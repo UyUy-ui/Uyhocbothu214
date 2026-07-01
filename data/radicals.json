@@ -1,0 +1,3797 @@
+[
+  {
+    "id": 1,
+    "radical": "一",
+    "pinyin": "yī",
+    "hanviet": "Nhất",
+    "meaning": "một",
+    "strokes": 1,
+    "examples": [
+      {
+        "char": "三",
+        "pinyin": "sān",
+        "meaning": "ba"
+      },
+      {
+        "char": "上",
+        "pinyin": "shàng",
+        "meaning": "trên"
+      },
+      {
+        "char": "下",
+        "pinyin": "xià",
+        "meaning": "dưới"
+      }
+    ],
+    "memory_tip": "Một nét ngang duy nhất — hãy tưởng tượng đường chân trời, biểu thị số 1 và khởi đầu của mọi con chữ.",
+    "related": [],
+    "themes": [
+      "khac"
+    ]
+  },
+  {
+    "id": 2,
+    "radical": "丨",
+    "pinyin": "gǔn",
+    "hanviet": "Cổn",
+    "meaning": "nét sổ",
+    "strokes": 1,
+    "examples": [],
+    "memory_tip": "Bộ Cổn (丨) mang nghĩa 'nét sổ', gồm 1 nét. Hãy thử liên tưởng hình dáng của '丨' với ý nghĩa 'nét sổ' để khắc sâu vào trí nhớ — viết tay bộ thủ này 5 lần trong khi đọc to pinyin sẽ giúp bạn nhớ lâu hơn.",
+    "related": [],
+    "themes": [
+      "khac"
+    ]
+  },
+  {
+    "id": 3,
+    "radical": "丶",
+    "pinyin": "zhǔ",
+    "hanviet": "Chủ",
+    "meaning": "nét chấm",
+    "strokes": 1,
+    "examples": [],
+    "memory_tip": "Bộ Chủ (丶) mang nghĩa 'nét chấm', gồm 1 nét. Hãy thử liên tưởng hình dáng của '丶' với ý nghĩa 'nét chấm' để khắc sâu vào trí nhớ — viết tay bộ thủ này 5 lần trong khi đọc to pinyin sẽ giúp bạn nhớ lâu hơn.",
+    "related": [],
+    "themes": [
+      "khac"
+    ]
+  },
+  {
+    "id": 4,
+    "radical": "丿",
+    "pinyin": "piě",
+    "hanviet": "Phiệt",
+    "meaning": "nét phẩy",
+    "strokes": 1,
+    "examples": [],
+    "memory_tip": "Bộ Phiệt (丿) mang nghĩa 'nét phẩy', gồm 1 nét. Hãy thử liên tưởng hình dáng của '丿' với ý nghĩa 'nét phẩy' để khắc sâu vào trí nhớ — viết tay bộ thủ này 5 lần trong khi đọc to pinyin sẽ giúp bạn nhớ lâu hơn.",
+    "related": [],
+    "themes": [
+      "khac"
+    ]
+  },
+  {
+    "id": 5,
+    "radical": "乙",
+    "pinyin": "yǐ",
+    "hanviet": "Ất",
+    "meaning": "con én / can Ất",
+    "strokes": 1,
+    "examples": [],
+    "memory_tip": "Bộ Ất (乙) mang nghĩa 'con én / can Ất', gồm 1 nét. Hãy thử liên tưởng hình dáng của '乙' với ý nghĩa 'con én / can Ất' để khắc sâu vào trí nhớ — viết tay bộ thủ này 5 lần trong khi đọc to pinyin sẽ giúp bạn nhớ lâu hơn.",
+    "related": [],
+    "themes": [
+      "khac"
+    ]
+  },
+  {
+    "id": 6,
+    "radical": "亅",
+    "pinyin": "jué",
+    "hanviet": "Quyết",
+    "meaning": "nét móc",
+    "strokes": 1,
+    "examples": [],
+    "memory_tip": "Bộ Quyết (亅) mang nghĩa 'nét móc', gồm 1 nét. Hãy thử liên tưởng hình dáng của '亅' với ý nghĩa 'nét móc' để khắc sâu vào trí nhớ — viết tay bộ thủ này 5 lần trong khi đọc to pinyin sẽ giúp bạn nhớ lâu hơn.",
+    "related": [],
+    "themes": [
+      "khac"
+    ]
+  },
+  {
+    "id": 7,
+    "radical": "二",
+    "pinyin": "èr",
+    "hanviet": "Nhị",
+    "meaning": "hai",
+    "strokes": 2,
+    "examples": [],
+    "memory_tip": "Bộ Nhị (二) mang nghĩa 'hai', gồm 2 nét. Hãy thử liên tưởng hình dáng của '二' với ý nghĩa 'hai' để khắc sâu vào trí nhớ — viết tay bộ thủ này 5 lần trong khi đọc to pinyin sẽ giúp bạn nhớ lâu hơn.",
+    "related": [],
+    "themes": [
+      "khac"
+    ]
+  },
+  {
+    "id": 8,
+    "radical": "亠",
+    "pinyin": "tóu",
+    "hanviet": "Đầu",
+    "meaning": "nắp đậy",
+    "strokes": 2,
+    "examples": [],
+    "memory_tip": "Bộ Đầu (亠) mang nghĩa 'nắp đậy', gồm 2 nét. Hãy thử liên tưởng hình dáng của '亠' với ý nghĩa 'nắp đậy' để khắc sâu vào trí nhớ — viết tay bộ thủ này 5 lần trong khi đọc to pinyin sẽ giúp bạn nhớ lâu hơn.",
+    "related": [],
+    "themes": [
+      "khac"
+    ]
+  },
+  {
+    "id": 9,
+    "radical": "人",
+    "pinyin": "rén",
+    "hanviet": "Nhân",
+    "meaning": "người",
+    "strokes": 2,
+    "examples": [
+      {
+        "char": "你",
+        "pinyin": "nǐ",
+        "meaning": "bạn"
+      },
+      {
+        "char": "他",
+        "pinyin": "tā",
+        "meaning": "anh ấy"
+      },
+      {
+        "char": "们",
+        "pinyin": "men",
+        "meaning": "(số nhiều)"
+      }
+    ],
+    "memory_tip": "人 trông như hình một người đang bước đi với hai chân dạng ra — đây là bộ xuất hiện nhiều nhất trong chữ Hán vì liên quan đến 'con người'.",
+    "related": [
+      10,
+      11,
+      44,
+      61,
+      64,
+      74
+    ],
+    "themes": [
+      "con-nguoi"
+    ]
+  },
+  {
+    "id": 10,
+    "radical": "儿",
+    "pinyin": "ér",
+    "hanviet": "Nhân (chân người)",
+    "meaning": "chân người, trẻ con",
+    "strokes": 2,
+    "examples": [],
+    "memory_tip": "儿 giống hình đôi chân người đang đi, đặt ở dưới chữ nên còn gọi là 'nhân chân' (人 khi đứng dưới cùng một chữ).",
+    "related": [
+      9,
+      11,
+      44,
+      61,
+      64,
+      74
+    ],
+    "themes": [
+      "con-nguoi"
+    ]
+  },
+  {
+    "id": 11,
+    "radical": "入",
+    "pinyin": "rù",
+    "hanviet": "Nhập",
+    "meaning": "vào",
+    "strokes": 2,
+    "examples": [],
+    "memory_tip": "Bộ Nhập (入) mang nghĩa 'vào', gồm 2 nét. Hãy thử liên tưởng hình dáng của '入' với ý nghĩa 'vào' để khắc sâu vào trí nhớ — viết tay bộ thủ này 5 lần trong khi đọc to pinyin sẽ giúp bạn nhớ lâu hơn.",
+    "related": [
+      9,
+      10
+    ],
+    "themes": [
+      "khac"
+    ]
+  },
+  {
+    "id": 12,
+    "radical": "八",
+    "pinyin": "bā",
+    "hanviet": "Bát",
+    "meaning": "tám",
+    "strokes": 2,
+    "examples": [],
+    "memory_tip": "Bộ Bát (八) mang nghĩa 'tám', gồm 2 nét. Hãy thử liên tưởng hình dáng của '八' với ý nghĩa 'tám' để khắc sâu vào trí nhớ — viết tay bộ thủ này 5 lần trong khi đọc to pinyin sẽ giúp bạn nhớ lâu hơn.",
+    "related": [],
+    "themes": [
+      "khac"
+    ]
+  },
+  {
+    "id": 13,
+    "radical": "冂",
+    "pinyin": "jiōng",
+    "hanviet": "Quynh",
+    "meaning": "vùng biên ải",
+    "strokes": 2,
+    "examples": [],
+    "memory_tip": "Bộ Quynh (冂) mang nghĩa 'vùng biên ải', gồm 2 nét. Hãy thử liên tưởng hình dáng của '冂' với ý nghĩa 'vùng biên ải' để khắc sâu vào trí nhớ — viết tay bộ thủ này 5 lần trong khi đọc to pinyin sẽ giúp bạn nhớ lâu hơn.",
+    "related": [
+      17,
+      22,
+      31
+    ],
+    "themes": [
+      "khac"
+    ]
+  },
+  {
+    "id": 14,
+    "radical": "冖",
+    "pinyin": "mì",
+    "hanviet": "Mịch",
+    "meaning": "trùm khăn",
+    "strokes": 2,
+    "examples": [],
+    "memory_tip": "Bộ Mịch (冖) mang nghĩa 'trùm khăn', gồm 2 nét. Hãy thử liên tưởng hình dáng của '冖' với ý nghĩa 'trùm khăn' để khắc sâu vào trí nhớ — viết tay bộ thủ này 5 lần trong khi đọc to pinyin sẽ giúp bạn nhớ lâu hơn.",
+    "related": [],
+    "themes": [
+      "khac"
+    ]
+  },
+  {
+    "id": 15,
+    "radical": "冫",
+    "pinyin": "bīng",
+    "hanviet": "Băng",
+    "meaning": "băng giá",
+    "strokes": 2,
+    "examples": [],
+    "memory_tip": "Bộ Băng (冫) mang nghĩa 'băng giá', gồm 2 nét. Hãy thử liên tưởng hình dáng của '冫' với ý nghĩa 'băng giá' để khắc sâu vào trí nhớ — viết tay bộ thủ này 5 lần trong khi đọc to pinyin sẽ giúp bạn nhớ lâu hơn.",
+    "related": [],
+    "themes": [
+      "khac"
+    ]
+  },
+  {
+    "id": 16,
+    "radical": "几",
+    "pinyin": "jī",
+    "hanviet": "Kỷ",
+    "meaning": "cái ghế nhỏ, cái án",
+    "strokes": 2,
+    "examples": [],
+    "memory_tip": "Bộ Kỷ (几) mang nghĩa 'cái ghế nhỏ, cái án', gồm 2 nét. Hãy thử liên tưởng hình dáng của '几' với ý nghĩa 'cái ghế nhỏ, cái án' để khắc sâu vào trí nhớ — viết tay bộ thủ này 5 lần trong khi đọc to pinyin sẽ giúp bạn nhớ lâu hơn.",
+    "related": [],
+    "themes": [
+      "khac"
+    ]
+  },
+  {
+    "id": 17,
+    "radical": "凵",
+    "pinyin": "kǎn",
+    "hanviet": "Khảm",
+    "meaning": "há miệng, hố",
+    "strokes": 2,
+    "examples": [],
+    "memory_tip": "Bộ Khảm (凵) mang nghĩa 'há miệng, hố', gồm 2 nét. Hãy thử liên tưởng hình dáng của '凵' với ý nghĩa 'há miệng, hố' để khắc sâu vào trí nhớ — viết tay bộ thủ này 5 lần trong khi đọc to pinyin sẽ giúp bạn nhớ lâu hơn.",
+    "related": [
+      13,
+      22,
+      31
+    ],
+    "themes": [
+      "khac"
+    ]
+  },
+  {
+    "id": 18,
+    "radical": "刀",
+    "pinyin": "dāo",
+    "hanviet": "Đao",
+    "meaning": "con dao",
+    "strokes": 2,
+    "examples": [],
+    "memory_tip": "刀 vẽ lại hình lưỡi dao cong với sống dao — khi ghép trái thành 刂 (lập đao), luôn liên quan tới cắt, chém.",
+    "related": [],
+    "themes": [
+      "khac"
+    ]
+  },
+  {
+    "id": 19,
+    "radical": "力",
+    "pinyin": "lì",
+    "hanviet": "Lực",
+    "meaning": "sức lực",
+    "strokes": 2,
+    "examples": [],
+    "memory_tip": "Bộ Lực (力) mang nghĩa 'sức lực', gồm 2 nét. Hãy thử liên tưởng hình dáng của '力' với ý nghĩa 'sức lực' để khắc sâu vào trí nhớ — viết tay bộ thủ này 5 lần trong khi đọc to pinyin sẽ giúp bạn nhớ lâu hơn.",
+    "related": [],
+    "themes": [
+      "khac"
+    ]
+  },
+  {
+    "id": 20,
+    "radical": "勹",
+    "pinyin": "bāo",
+    "hanviet": "Bao",
+    "meaning": "bao bọc",
+    "strokes": 2,
+    "examples": [],
+    "memory_tip": "Bộ Bao (勹) mang nghĩa 'bao bọc', gồm 2 nét. Hãy thử liên tưởng hình dáng của '勹' với ý nghĩa 'bao bọc' để khắc sâu vào trí nhớ — viết tay bộ thủ này 5 lần trong khi đọc to pinyin sẽ giúp bạn nhớ lâu hơn.",
+    "related": [],
+    "themes": [
+      "khac"
+    ]
+  },
+  {
+    "id": 21,
+    "radical": "匕",
+    "pinyin": "bǐ",
+    "hanviet": "Chuỷ",
+    "meaning": "cái thìa",
+    "strokes": 2,
+    "examples": [],
+    "memory_tip": "Bộ Chuỷ (匕) mang nghĩa 'cái thìa', gồm 2 nét. Hãy thử liên tưởng hình dáng của '匕' với ý nghĩa 'cái thìa' để khắc sâu vào trí nhớ — viết tay bộ thủ này 5 lần trong khi đọc to pinyin sẽ giúp bạn nhớ lâu hơn.",
+    "related": [],
+    "themes": [
+      "khac"
+    ]
+  },
+  {
+    "id": 22,
+    "radical": "匚",
+    "pinyin": "fāng",
+    "hanviet": "Phương",
+    "meaning": "tủ đựng đồ",
+    "strokes": 2,
+    "examples": [],
+    "memory_tip": "Bộ Phương (匚) mang nghĩa 'tủ đựng đồ', gồm 2 nét. Hãy thử liên tưởng hình dáng của '匚' với ý nghĩa 'tủ đựng đồ' để khắc sâu vào trí nhớ — viết tay bộ thủ này 5 lần trong khi đọc to pinyin sẽ giúp bạn nhớ lâu hơn.",
+    "related": [
+      13,
+      17,
+      31
+    ],
+    "themes": [
+      "khac"
+    ]
+  },
+  {
+    "id": 23,
+    "radical": "匸",
+    "pinyin": "xì",
+    "hanviet": "Hễ",
+    "meaning": "che giấu",
+    "strokes": 2,
+    "examples": [],
+    "memory_tip": "Bộ Hễ (匸) mang nghĩa 'che giấu', gồm 2 nét. Hãy thử liên tưởng hình dáng của '匸' với ý nghĩa 'che giấu' để khắc sâu vào trí nhớ — viết tay bộ thủ này 5 lần trong khi đọc to pinyin sẽ giúp bạn nhớ lâu hơn.",
+    "related": [],
+    "themes": [
+      "khac"
+    ]
+  },
+  {
+    "id": 24,
+    "radical": "十",
+    "pinyin": "shí",
+    "hanviet": "Thập",
+    "meaning": "mười",
+    "strokes": 2,
+    "examples": [],
+    "memory_tip": "Bộ Thập (十) mang nghĩa 'mười', gồm 2 nét. Hãy thử liên tưởng hình dáng của '十' với ý nghĩa 'mười' để khắc sâu vào trí nhớ — viết tay bộ thủ này 5 lần trong khi đọc to pinyin sẽ giúp bạn nhớ lâu hơn.",
+    "related": [],
+    "themes": [
+      "khac"
+    ]
+  },
+  {
+    "id": 25,
+    "radical": "卜",
+    "pinyin": "bǔ",
+    "hanviet": "Bốc",
+    "meaning": "bói toán",
+    "strokes": 2,
+    "examples": [],
+    "memory_tip": "Bộ Bốc (卜) mang nghĩa 'bói toán', gồm 2 nét. Hãy thử liên tưởng hình dáng của '卜' với ý nghĩa 'bói toán' để khắc sâu vào trí nhớ — viết tay bộ thủ này 5 lần trong khi đọc to pinyin sẽ giúp bạn nhớ lâu hơn.",
+    "related": [],
+    "themes": [
+      "khac"
+    ]
+  },
+  {
+    "id": 26,
+    "radical": "卩",
+    "pinyin": "jié",
+    "hanviet": "Tiết",
+    "meaning": "cái ấn, đốt tre",
+    "strokes": 2,
+    "examples": [],
+    "memory_tip": "Bộ Tiết (卩) mang nghĩa 'cái ấn, đốt tre', gồm 2 nét. Hãy thử liên tưởng hình dáng của '卩' với ý nghĩa 'cái ấn, đốt tre' để khắc sâu vào trí nhớ — viết tay bộ thủ này 5 lần trong khi đọc to pinyin sẽ giúp bạn nhớ lâu hơn.",
+    "related": [],
+    "themes": [
+      "khac"
+    ]
+  },
+  {
+    "id": 27,
+    "radical": "厂",
+    "pinyin": "hàn",
+    "hanviet": "Hán",
+    "meaning": "sườn núi, mái đá",
+    "strokes": 2,
+    "examples": [],
+    "memory_tip": "Bộ Hán (厂) mang nghĩa 'sườn núi, mái đá', gồm 2 nét. Hãy thử liên tưởng hình dáng của '厂' với ý nghĩa 'sườn núi, mái đá' để khắc sâu vào trí nhớ — viết tay bộ thủ này 5 lần trong khi đọc to pinyin sẽ giúp bạn nhớ lâu hơn.",
+    "related": [],
+    "themes": [
+      "khac"
+    ]
+  },
+  {
+    "id": 28,
+    "radical": "厶",
+    "pinyin": "sī",
+    "hanviet": "Khư",
+    "meaning": "riêng tư",
+    "strokes": 2,
+    "examples": [],
+    "memory_tip": "Bộ Khư (厶) mang nghĩa 'riêng tư', gồm 2 nét. Hãy thử liên tưởng hình dáng của '厶' với ý nghĩa 'riêng tư' để khắc sâu vào trí nhớ — viết tay bộ thủ này 5 lần trong khi đọc to pinyin sẽ giúp bạn nhớ lâu hơn.",
+    "related": [],
+    "themes": [
+      "khac"
+    ]
+  },
+  {
+    "id": 29,
+    "radical": "又",
+    "pinyin": "yòu",
+    "hanviet": "Hựu",
+    "meaning": "lại nữa, tay phải",
+    "strokes": 2,
+    "examples": [],
+    "memory_tip": "Bộ Hựu (又) mang nghĩa 'lại nữa, tay phải', gồm 2 nét. Hãy thử liên tưởng hình dáng của '又' với ý nghĩa 'lại nữa, tay phải' để khắc sâu vào trí nhớ — viết tay bộ thủ này 5 lần trong khi đọc to pinyin sẽ giúp bạn nhớ lâu hơn.",
+    "related": [],
+    "themes": [
+      "khac"
+    ]
+  },
+  {
+    "id": 30,
+    "radical": "口",
+    "pinyin": "kǒu",
+    "hanviet": "Khẩu",
+    "meaning": "miệng",
+    "strokes": 3,
+    "examples": [
+      {
+        "char": "吃",
+        "pinyin": "chī",
+        "meaning": "ăn"
+      },
+      {
+        "char": "叫",
+        "pinyin": "jiào",
+        "meaning": "gọi, tên là"
+      },
+      {
+        "char": "和",
+        "pinyin": "hé",
+        "meaning": "và"
+      }
+    ],
+    "memory_tip": "口 là hình vuông tượng trưng cái miệng đang há ra — mọi chữ có bộ này thường liên quan đến ăn, nói, la hét.",
+    "related": [],
+    "themes": [
+      "khac"
+    ]
+  },
+  {
+    "id": 31,
+    "radical": "囗",
+    "pinyin": "wéi",
+    "hanviet": "Vi",
+    "meaning": "vây quanh",
+    "strokes": 3,
+    "examples": [],
+    "memory_tip": "Bộ Vi (囗) mang nghĩa 'vây quanh', gồm 3 nét. Hãy thử liên tưởng hình dáng của '囗' với ý nghĩa 'vây quanh' để khắc sâu vào trí nhớ — viết tay bộ thủ này 5 lần trong khi đọc to pinyin sẽ giúp bạn nhớ lâu hơn.",
+    "related": [
+      13,
+      17,
+      22
+    ],
+    "themes": [
+      "khac"
+    ]
+  },
+  {
+    "id": 32,
+    "radical": "土",
+    "pinyin": "tǔ",
+    "hanviet": "Thổ",
+    "meaning": "đất",
+    "strokes": 3,
+    "examples": [
+      {
+        "char": "地",
+        "pinyin": "dì",
+        "meaning": "đất"
+      },
+      {
+        "char": "场",
+        "pinyin": "chǎng",
+        "meaning": "sân bãi"
+      },
+      {
+        "char": "城",
+        "pinyin": "chéng",
+        "meaning": "thành phố"
+      }
+    ],
+    "memory_tip": "Bộ Thổ (土) mang nghĩa 'đất', gồm 3 nét. Hãy thử liên tưởng hình dáng của '土' với ý nghĩa 'đất' để khắc sâu vào trí nhớ — viết tay bộ thủ này 5 lần trong khi đọc to pinyin sẽ giúp bạn nhớ lâu hơn.",
+    "related": [],
+    "themes": [
+      "thien-nhien"
+    ]
+  },
+  {
+    "id": 33,
+    "radical": "士",
+    "pinyin": "shì",
+    "hanviet": "Sĩ",
+    "meaning": "kẻ sĩ",
+    "strokes": 3,
+    "examples": [],
+    "memory_tip": "Bộ Sĩ (士) mang nghĩa 'kẻ sĩ', gồm 3 nét. Hãy thử liên tưởng hình dáng của '士' với ý nghĩa 'kẻ sĩ' để khắc sâu vào trí nhớ — viết tay bộ thủ này 5 lần trong khi đọc to pinyin sẽ giúp bạn nhớ lâu hơn.",
+    "related": [],
+    "themes": [
+      "khac"
+    ]
+  },
+  {
+    "id": 34,
+    "radical": "夂",
+    "pinyin": "zhǐ",
+    "hanviet": "Truy",
+    "meaning": "đi chậm, theo sau",
+    "strokes": 3,
+    "examples": [],
+    "memory_tip": "Bộ Truy (夂) mang nghĩa 'đi chậm, theo sau', gồm 3 nét. Hãy thử liên tưởng hình dáng của '夂' với ý nghĩa 'đi chậm, theo sau' để khắc sâu vào trí nhớ — viết tay bộ thủ này 5 lần trong khi đọc to pinyin sẽ giúp bạn nhớ lâu hơn.",
+    "related": [],
+    "themes": [
+      "khac"
+    ]
+  },
+  {
+    "id": 35,
+    "radical": "夊",
+    "pinyin": "suī",
+    "hanviet": "Tuy",
+    "meaning": "đi chậm rãi",
+    "strokes": 3,
+    "examples": [],
+    "memory_tip": "Bộ Tuy (夊) mang nghĩa 'đi chậm rãi', gồm 3 nét. Hãy thử liên tưởng hình dáng của '夊' với ý nghĩa 'đi chậm rãi' để khắc sâu vào trí nhớ — viết tay bộ thủ này 5 lần trong khi đọc to pinyin sẽ giúp bạn nhớ lâu hơn.",
+    "related": [],
+    "themes": [
+      "khac"
+    ]
+  },
+  {
+    "id": 36,
+    "radical": "夕",
+    "pinyin": "xī",
+    "hanviet": "Tịch",
+    "meaning": "buổi tối",
+    "strokes": 3,
+    "examples": [],
+    "memory_tip": "Bộ Tịch (夕) mang nghĩa 'buổi tối', gồm 3 nét. Hãy thử liên tưởng hình dáng của '夕' với ý nghĩa 'buổi tối' để khắc sâu vào trí nhớ — viết tay bộ thủ này 5 lần trong khi đọc to pinyin sẽ giúp bạn nhớ lâu hơn.",
+    "related": [],
+    "themes": [
+      "khac"
+    ]
+  },
+  {
+    "id": 37,
+    "radical": "大",
+    "pinyin": "dà",
+    "hanviet": "Đại",
+    "meaning": "to lớn",
+    "strokes": 3,
+    "examples": [
+      {
+        "char": "天",
+        "pinyin": "tiān",
+        "meaning": "trời"
+      },
+      {
+        "char": "太",
+        "pinyin": "tài",
+        "meaning": "quá"
+      },
+      {
+        "char": "夫",
+        "pinyin": "fū",
+        "meaning": "chồng"
+      }
+    ],
+    "memory_tip": "大 là hình người dang rộng hai tay hai chân — thể hiện sự 'to lớn'.",
+    "related": [],
+    "themes": [
+      "con-nguoi"
+    ]
+  },
+  {
+    "id": 38,
+    "radical": "女",
+    "pinyin": "nǚ",
+    "hanviet": "Nữ",
+    "meaning": "con gái, phụ nữ",
+    "strokes": 3,
+    "examples": [
+      {
+        "char": "好",
+        "pinyin": "hǎo",
+        "meaning": "tốt"
+      },
+      {
+        "char": "妈",
+        "pinyin": "mā",
+        "meaning": "mẹ"
+      },
+      {
+        "char": "姐",
+        "pinyin": "jiě",
+        "meaning": "chị"
+      }
+    ],
+    "memory_tip": "女 vẽ dáng người phụ nữ đang quỳ, tay khoanh trước ngực — cội nguồn của nhiều chữ liên quan đến phụ nữ, gia đình.",
+    "related": [],
+    "themes": [
+      "con-nguoi"
+    ]
+  },
+  {
+    "id": 39,
+    "radical": "子",
+    "pinyin": "zǐ",
+    "hanviet": "Tử",
+    "meaning": "con",
+    "strokes": 3,
+    "examples": [
+      {
+        "char": "字",
+        "pinyin": "zì",
+        "meaning": "chữ"
+      },
+      {
+        "char": "学",
+        "pinyin": "xué",
+        "meaning": "học"
+      },
+      {
+        "char": "孩",
+        "pinyin": "hái",
+        "meaning": "đứa trẻ"
+      }
+    ],
+    "memory_tip": "子 là hình một em bé quấn tã, đầu to thân nhỏ — biểu thị 'con cái'.",
+    "related": [],
+    "themes": [
+      "con-nguoi"
+    ]
+  },
+  {
+    "id": 40,
+    "radical": "宀",
+    "pinyin": "mián",
+    "hanviet": "Miên",
+    "meaning": "mái nhà",
+    "strokes": 3,
+    "examples": [
+      {
+        "char": "家",
+        "pinyin": "jiā",
+        "meaning": "nhà"
+      },
+      {
+        "char": "室",
+        "pinyin": "shì",
+        "meaning": "phòng"
+      },
+      {
+        "char": "安",
+        "pinyin": "ān",
+        "meaning": "yên ổn"
+      }
+    ],
+    "memory_tip": "宀 là mái nhà nghiêng hai bên, y hệt hình một mái nhà — mọi chữ có bộ này đều liên quan đến nhà cửa.",
+    "related": [],
+    "themes": [
+      "khac"
+    ]
+  },
+  {
+    "id": 41,
+    "radical": "寸",
+    "pinyin": "cùn",
+    "hanviet": "Thốn",
+    "meaning": "tấc (đơn vị đo)",
+    "strokes": 3,
+    "examples": [],
+    "memory_tip": "Bộ Thốn (寸) mang nghĩa 'tấc (đơn vị đo)', gồm 3 nét. Hãy thử liên tưởng hình dáng của '寸' với ý nghĩa 'tấc (đơn vị đo)' để khắc sâu vào trí nhớ — viết tay bộ thủ này 5 lần trong khi đọc to pinyin sẽ giúp bạn nhớ lâu hơn.",
+    "related": [],
+    "themes": [
+      "khac"
+    ]
+  },
+  {
+    "id": 42,
+    "radical": "小",
+    "pinyin": "xiǎo",
+    "hanviet": "Tiểu",
+    "meaning": "nhỏ bé",
+    "strokes": 3,
+    "examples": [
+      {
+        "char": "少",
+        "pinyin": "shǎo",
+        "meaning": "ít"
+      },
+      {
+        "char": "尖",
+        "pinyin": "jiān",
+        "meaning": "nhọn"
+      },
+      {
+        "char": "尘",
+        "pinyin": "chén",
+        "meaning": "bụi"
+      }
+    ],
+    "memory_tip": "Bộ Tiểu (小) mang nghĩa 'nhỏ bé', gồm 3 nét. Hãy thử liên tưởng hình dáng của '小' với ý nghĩa 'nhỏ bé' để khắc sâu vào trí nhớ — viết tay bộ thủ này 5 lần trong khi đọc to pinyin sẽ giúp bạn nhớ lâu hơn.",
+    "related": [],
+    "themes": [
+      "khac"
+    ]
+  },
+  {
+    "id": 43,
+    "radical": "尢",
+    "pinyin": "wāng",
+    "hanviet": "Uông",
+    "meaning": "đi khập khiễng",
+    "strokes": 3,
+    "examples": [],
+    "memory_tip": "Bộ Uông (尢) mang nghĩa 'đi khập khiễng', gồm 3 nét. Hãy thử liên tưởng hình dáng của '尢' với ý nghĩa 'đi khập khiễng' để khắc sâu vào trí nhớ — viết tay bộ thủ này 5 lần trong khi đọc to pinyin sẽ giúp bạn nhớ lâu hơn.",
+    "related": [],
+    "themes": [
+      "khac"
+    ]
+  },
+  {
+    "id": 44,
+    "radical": "尸",
+    "pinyin": "shī",
+    "hanviet": "Thi",
+    "meaning": "xác chết, thân người",
+    "strokes": 3,
+    "examples": [],
+    "memory_tip": "Bộ Thi (尸) mang nghĩa 'xác chết, thân người', gồm 3 nét. Hãy thử liên tưởng hình dáng của '尸' với ý nghĩa 'xác chết, thân người' để khắc sâu vào trí nhớ — viết tay bộ thủ này 5 lần trong khi đọc to pinyin sẽ giúp bạn nhớ lâu hơn.",
+    "related": [
+      9,
+      10,
+      61,
+      64,
+      74,
+      109
+    ],
+    "themes": [
+      "con-nguoi"
+    ]
+  },
+  {
+    "id": 45,
+    "radical": "屮",
+    "pinyin": "chè",
+    "hanviet": "Triệt",
+    "meaning": "mầm cây mới mọc",
+    "strokes": 3,
+    "examples": [],
+    "memory_tip": "Bộ Triệt (屮) mang nghĩa 'mầm cây mới mọc', gồm 3 nét. Hãy thử liên tưởng hình dáng của '屮' với ý nghĩa 'mầm cây mới mọc' để khắc sâu vào trí nhớ — viết tay bộ thủ này 5 lần trong khi đọc to pinyin sẽ giúp bạn nhớ lâu hơn.",
+    "related": [],
+    "themes": [
+      "khac"
+    ]
+  },
+  {
+    "id": 46,
+    "radical": "山",
+    "pinyin": "shān",
+    "hanviet": "Sơn",
+    "meaning": "núi",
+    "strokes": 3,
+    "examples": [
+      {
+        "char": "岁",
+        "pinyin": "suì",
+        "meaning": "tuổi"
+      },
+      {
+        "char": "岛",
+        "pinyin": "dǎo",
+        "meaning": "đảo"
+      },
+      {
+        "char": "岸",
+        "pinyin": "àn",
+        "meaning": "bờ"
+      }
+    ],
+    "memory_tip": "山 vẽ ba đỉnh núi nhấp nhô — hình ảnh trực quan nhất trong 214 bộ thủ.",
+    "related": [],
+    "themes": [
+      "thien-nhien"
+    ]
+  },
+  {
+    "id": 47,
+    "radical": "巛",
+    "pinyin": "chuān",
+    "hanviet": "Xuyên",
+    "meaning": "dòng sông",
+    "strokes": 3,
+    "examples": [],
+    "memory_tip": "Bộ Xuyên (巛) mang nghĩa 'dòng sông', gồm 3 nét. Hãy thử liên tưởng hình dáng của '巛' với ý nghĩa 'dòng sông' để khắc sâu vào trí nhớ — viết tay bộ thủ này 5 lần trong khi đọc to pinyin sẽ giúp bạn nhớ lâu hơn.",
+    "related": [],
+    "themes": [
+      "khac"
+    ]
+  },
+  {
+    "id": 48,
+    "radical": "工",
+    "pinyin": "gōng",
+    "hanviet": "Công",
+    "meaning": "công việc, thợ",
+    "strokes": 3,
+    "examples": [],
+    "memory_tip": "Bộ Công (工) mang nghĩa 'công việc, thợ', gồm 3 nét. Hãy thử liên tưởng hình dáng của '工' với ý nghĩa 'công việc, thợ' để khắc sâu vào trí nhớ — viết tay bộ thủ này 5 lần trong khi đọc to pinyin sẽ giúp bạn nhớ lâu hơn.",
+    "related": [],
+    "themes": [
+      "khac"
+    ]
+  },
+  {
+    "id": 49,
+    "radical": "己",
+    "pinyin": "jǐ",
+    "hanviet": "Kỷ",
+    "meaning": "bản thân mình",
+    "strokes": 3,
+    "examples": [],
+    "memory_tip": "Bộ Kỷ (己) mang nghĩa 'bản thân mình', gồm 3 nét. Hãy thử liên tưởng hình dáng của '己' với ý nghĩa 'bản thân mình' để khắc sâu vào trí nhớ — viết tay bộ thủ này 5 lần trong khi đọc to pinyin sẽ giúp bạn nhớ lâu hơn.",
+    "related": [],
+    "themes": [
+      "khac"
+    ]
+  },
+  {
+    "id": 50,
+    "radical": "巾",
+    "pinyin": "jīn",
+    "hanviet": "Cân",
+    "meaning": "cái khăn",
+    "strokes": 3,
+    "examples": [],
+    "memory_tip": "Bộ Cân (巾) mang nghĩa 'cái khăn', gồm 3 nét. Hãy thử liên tưởng hình dáng của '巾' với ý nghĩa 'cái khăn' để khắc sâu vào trí nhớ — viết tay bộ thủ này 5 lần trong khi đọc to pinyin sẽ giúp bạn nhớ lâu hơn.",
+    "related": [],
+    "themes": [
+      "khac"
+    ]
+  },
+  {
+    "id": 51,
+    "radical": "干",
+    "pinyin": "gān",
+    "hanviet": "Can",
+    "meaning": "can dự, khô",
+    "strokes": 3,
+    "examples": [],
+    "memory_tip": "Bộ Can (干) mang nghĩa 'can dự, khô', gồm 3 nét. Hãy thử liên tưởng hình dáng của '干' với ý nghĩa 'can dự, khô' để khắc sâu vào trí nhớ — viết tay bộ thủ này 5 lần trong khi đọc to pinyin sẽ giúp bạn nhớ lâu hơn.",
+    "related": [],
+    "themes": [
+      "khac"
+    ]
+  },
+  {
+    "id": 52,
+    "radical": "幺",
+    "pinyin": "yāo",
+    "hanviet": "Yêu",
+    "meaning": "tơ nhỏ, non yểu",
+    "strokes": 3,
+    "examples": [],
+    "memory_tip": "Bộ Yêu (幺) mang nghĩa 'tơ nhỏ, non yểu', gồm 3 nét. Hãy thử liên tưởng hình dáng của '幺' với ý nghĩa 'tơ nhỏ, non yểu' để khắc sâu vào trí nhớ — viết tay bộ thủ này 5 lần trong khi đọc to pinyin sẽ giúp bạn nhớ lâu hơn.",
+    "related": [],
+    "themes": [
+      "khac"
+    ]
+  },
+  {
+    "id": 53,
+    "radical": "广",
+    "pinyin": "guǎng",
+    "hanviet": "Nghiễm",
+    "meaning": "mái hiên, nhà rộng",
+    "strokes": 3,
+    "examples": [],
+    "memory_tip": "Bộ Nghiễm (广) mang nghĩa 'mái hiên, nhà rộng', gồm 3 nét. Hãy thử liên tưởng hình dáng của '广' với ý nghĩa 'mái hiên, nhà rộng' để khắc sâu vào trí nhớ — viết tay bộ thủ này 5 lần trong khi đọc to pinyin sẽ giúp bạn nhớ lâu hơn.",
+    "related": [],
+    "themes": [
+      "khac"
+    ]
+  },
+  {
+    "id": 54,
+    "radical": "廴",
+    "pinyin": "yǐn",
+    "hanviet": "Dẫn",
+    "meaning": "bước dài",
+    "strokes": 3,
+    "examples": [],
+    "memory_tip": "Bộ Dẫn (廴) mang nghĩa 'bước dài', gồm 3 nét. Hãy thử liên tưởng hình dáng của '廴' với ý nghĩa 'bước dài' để khắc sâu vào trí nhớ — viết tay bộ thủ này 5 lần trong khi đọc to pinyin sẽ giúp bạn nhớ lâu hơn.",
+    "related": [
+      60,
+      144,
+      162
+    ],
+    "themes": [
+      "khac"
+    ]
+  },
+  {
+    "id": 55,
+    "radical": "廾",
+    "pinyin": "gǒng",
+    "hanviet": "Củng",
+    "meaning": "hai tay chắp lại",
+    "strokes": 3,
+    "examples": [],
+    "memory_tip": "Bộ Củng (廾) mang nghĩa 'hai tay chắp lại', gồm 3 nét. Hãy thử liên tưởng hình dáng của '廾' với ý nghĩa 'hai tay chắp lại' để khắc sâu vào trí nhớ — viết tay bộ thủ này 5 lần trong khi đọc to pinyin sẽ giúp bạn nhớ lâu hơn.",
+    "related": [],
+    "themes": [
+      "khac"
+    ]
+  },
+  {
+    "id": 56,
+    "radical": "弋",
+    "pinyin": "yì",
+    "hanviet": "Dặc",
+    "meaning": "cái cọc, mũi tên buộc dây",
+    "strokes": 3,
+    "examples": [],
+    "memory_tip": "Bộ Dặc (弋) mang nghĩa 'cái cọc, mũi tên buộc dây', gồm 3 nét. Hãy thử liên tưởng hình dáng của '弋' với ý nghĩa 'cái cọc, mũi tên buộc dây' để khắc sâu vào trí nhớ — viết tay bộ thủ này 5 lần trong khi đọc to pinyin sẽ giúp bạn nhớ lâu hơn.",
+    "related": [],
+    "themes": [
+      "khac"
+    ]
+  },
+  {
+    "id": 57,
+    "radical": "弓",
+    "pinyin": "gōng",
+    "hanviet": "Cung",
+    "meaning": "cây cung",
+    "strokes": 3,
+    "examples": [],
+    "memory_tip": "Bộ Cung (弓) mang nghĩa 'cây cung', gồm 3 nét. Hãy thử liên tưởng hình dáng của '弓' với ý nghĩa 'cây cung' để khắc sâu vào trí nhớ — viết tay bộ thủ này 5 lần trong khi đọc to pinyin sẽ giúp bạn nhớ lâu hơn.",
+    "related": [],
+    "themes": [
+      "khac"
+    ]
+  },
+  {
+    "id": 58,
+    "radical": "彐",
+    "pinyin": "jì",
+    "hanviet": "Kệ",
+    "meaning": "đầu con nhím",
+    "strokes": 3,
+    "examples": [],
+    "memory_tip": "Bộ Kệ (彐) mang nghĩa 'đầu con nhím', gồm 3 nét. Hãy thử liên tưởng hình dáng của '彐' với ý nghĩa 'đầu con nhím' để khắc sâu vào trí nhớ — viết tay bộ thủ này 5 lần trong khi đọc to pinyin sẽ giúp bạn nhớ lâu hơn.",
+    "related": [],
+    "themes": [
+      "khac"
+    ]
+  },
+  {
+    "id": 59,
+    "radical": "彡",
+    "pinyin": "shān",
+    "hanviet": "Sam",
+    "meaning": "lông tơ, vệt sáng",
+    "strokes": 3,
+    "examples": [],
+    "memory_tip": "Bộ Sam (彡) mang nghĩa 'lông tơ, vệt sáng', gồm 3 nét. Hãy thử liên tưởng hình dáng của '彡' với ý nghĩa 'lông tơ, vệt sáng' để khắc sâu vào trí nhớ — viết tay bộ thủ này 5 lần trong khi đọc to pinyin sẽ giúp bạn nhớ lâu hơn.",
+    "related": [],
+    "themes": [
+      "khac"
+    ]
+  },
+  {
+    "id": 60,
+    "radical": "彳",
+    "pinyin": "chì",
+    "hanviet": "Xích",
+    "meaning": "bước chân trái",
+    "strokes": 3,
+    "examples": [],
+    "memory_tip": "Bộ Xích (彳) mang nghĩa 'bước chân trái', gồm 3 nét. Hãy thử liên tưởng hình dáng của '彳' với ý nghĩa 'bước chân trái' để khắc sâu vào trí nhớ — viết tay bộ thủ này 5 lần trong khi đọc to pinyin sẽ giúp bạn nhớ lâu hơn.",
+    "related": [
+      54,
+      144,
+      162
+    ],
+    "themes": [
+      "khac"
+    ]
+  },
+  {
+    "id": 61,
+    "radical": "心",
+    "pinyin": "xīn",
+    "hanviet": "Tâm",
+    "meaning": "trái tim",
+    "strokes": 4,
+    "examples": [
+      {
+        "char": "想",
+        "pinyin": "xiǎng",
+        "meaning": "nghĩ"
+      },
+      {
+        "char": "忙",
+        "pinyin": "máng",
+        "meaning": "bận"
+      },
+      {
+        "char": "快",
+        "pinyin": "kuài",
+        "meaning": "nhanh"
+      }
+    ],
+    "memory_tip": "心 (khi viết đứng thẳng) mô phỏng hình trái tim với các ngăn tâm nhĩ — khi đứng bên trái biến thành 忄, luôn liên quan đến cảm xúc.",
+    "related": [
+      9,
+      10,
+      44,
+      64,
+      74,
+      109
+    ],
+    "themes": [
+      "con-nguoi"
+    ]
+  },
+  {
+    "id": 62,
+    "radical": "戈",
+    "pinyin": "gē",
+    "hanviet": "Qua",
+    "meaning": "cây giáo",
+    "strokes": 4,
+    "examples": [],
+    "memory_tip": "Bộ Qua (戈) mang nghĩa 'cây giáo', gồm 4 nét. Hãy thử liên tưởng hình dáng của '戈' với ý nghĩa 'cây giáo' để khắc sâu vào trí nhớ — viết tay bộ thủ này 5 lần trong khi đọc to pinyin sẽ giúp bạn nhớ lâu hơn.",
+    "related": [],
+    "themes": [
+      "khac"
+    ]
+  },
+  {
+    "id": 63,
+    "radical": "戶",
+    "pinyin": "hù",
+    "hanviet": "Hộ",
+    "meaning": "cánh cửa",
+    "strokes": 4,
+    "examples": [],
+    "memory_tip": "Bộ Hộ (戶) mang nghĩa 'cánh cửa', gồm 4 nét. Hãy thử liên tưởng hình dáng của '戶' với ý nghĩa 'cánh cửa' để khắc sâu vào trí nhớ — viết tay bộ thủ này 5 lần trong khi đọc to pinyin sẽ giúp bạn nhớ lâu hơn.",
+    "related": [],
+    "themes": [
+      "khac"
+    ]
+  },
+  {
+    "id": 64,
+    "radical": "手",
+    "pinyin": "shǒu",
+    "hanviet": "Thủ",
+    "meaning": "bàn tay",
+    "strokes": 4,
+    "examples": [
+      {
+        "char": "打",
+        "pinyin": "dǎ",
+        "meaning": "đánh"
+      },
+      {
+        "char": "找",
+        "pinyin": "zhǎo",
+        "meaning": "tìm"
+      },
+      {
+        "char": "拿",
+        "pinyin": "ná",
+        "meaning": "cầm"
+      }
+    ],
+    "memory_tip": "Bộ Thủ (手) mang nghĩa 'bàn tay', gồm 4 nét. Hãy thử liên tưởng hình dáng của '手' với ý nghĩa 'bàn tay' để khắc sâu vào trí nhớ — viết tay bộ thủ này 5 lần trong khi đọc to pinyin sẽ giúp bạn nhớ lâu hơn.",
+    "related": [
+      9,
+      10,
+      44,
+      61,
+      65,
+      66
+    ],
+    "themes": [
+      "con-nguoi"
+    ]
+  },
+  {
+    "id": 65,
+    "radical": "支",
+    "pinyin": "zhī",
+    "hanviet": "Chi",
+    "meaning": "chi nhánh, cành",
+    "strokes": 4,
+    "examples": [],
+    "memory_tip": "Bộ Chi (支) mang nghĩa 'chi nhánh, cành', gồm 4 nét. Hãy thử liên tưởng hình dáng của '支' với ý nghĩa 'chi nhánh, cành' để khắc sâu vào trí nhớ — viết tay bộ thủ này 5 lần trong khi đọc to pinyin sẽ giúp bạn nhớ lâu hơn.",
+    "related": [
+      64,
+      66
+    ],
+    "themes": [
+      "khac"
+    ]
+  },
+  {
+    "id": 66,
+    "radical": "攴",
+    "pinyin": "pū",
+    "hanviet": "Phộc",
+    "meaning": "gõ nhẹ, đánh khẽ",
+    "strokes": 4,
+    "examples": [],
+    "memory_tip": "Bộ Phộc (攴) mang nghĩa 'gõ nhẹ, đánh khẽ', gồm 4 nét. Hãy thử liên tưởng hình dáng của '攴' với ý nghĩa 'gõ nhẹ, đánh khẽ' để khắc sâu vào trí nhớ — viết tay bộ thủ này 5 lần trong khi đọc to pinyin sẽ giúp bạn nhớ lâu hơn.",
+    "related": [
+      64,
+      65
+    ],
+    "themes": [
+      "khac"
+    ]
+  },
+  {
+    "id": 67,
+    "radical": "文",
+    "pinyin": "wén",
+    "hanviet": "Văn",
+    "meaning": "chữ viết, văn vẻ",
+    "strokes": 4,
+    "examples": [],
+    "memory_tip": "Bộ Văn (文) mang nghĩa 'chữ viết, văn vẻ', gồm 4 nét. Hãy thử liên tưởng hình dáng của '文' với ý nghĩa 'chữ viết, văn vẻ' để khắc sâu vào trí nhớ — viết tay bộ thủ này 5 lần trong khi đọc to pinyin sẽ giúp bạn nhớ lâu hơn.",
+    "related": [],
+    "themes": [
+      "khac"
+    ]
+  },
+  {
+    "id": 68,
+    "radical": "斗",
+    "pinyin": "dǒu",
+    "hanviet": "Đẩu",
+    "meaning": "cái đấu đong, chòm sao",
+    "strokes": 4,
+    "examples": [],
+    "memory_tip": "Bộ Đẩu (斗) mang nghĩa 'cái đấu đong, chòm sao', gồm 4 nét. Hãy thử liên tưởng hình dáng của '斗' với ý nghĩa 'cái đấu đong, chòm sao' để khắc sâu vào trí nhớ — viết tay bộ thủ này 5 lần trong khi đọc to pinyin sẽ giúp bạn nhớ lâu hơn.",
+    "related": [],
+    "themes": [
+      "khac"
+    ]
+  },
+  {
+    "id": 69,
+    "radical": "斤",
+    "pinyin": "jīn",
+    "hanviet": "Cân",
+    "meaning": "cái rìu, cân (đơn vị)",
+    "strokes": 4,
+    "examples": [],
+    "memory_tip": "Bộ Cân (斤) mang nghĩa 'cái rìu, cân (đơn vị)', gồm 4 nét. Hãy thử liên tưởng hình dáng của '斤' với ý nghĩa 'cái rìu, cân (đơn vị)' để khắc sâu vào trí nhớ — viết tay bộ thủ này 5 lần trong khi đọc to pinyin sẽ giúp bạn nhớ lâu hơn.",
+    "related": [],
+    "themes": [
+      "khac"
+    ]
+  },
+  {
+    "id": 70,
+    "radical": "方",
+    "pinyin": "fāng",
+    "hanviet": "Phương",
+    "meaning": "phương hướng, vuông",
+    "strokes": 4,
+    "examples": [],
+    "memory_tip": "Bộ Phương (方) mang nghĩa 'phương hướng, vuông', gồm 4 nét. Hãy thử liên tưởng hình dáng của '方' với ý nghĩa 'phương hướng, vuông' để khắc sâu vào trí nhớ — viết tay bộ thủ này 5 lần trong khi đọc to pinyin sẽ giúp bạn nhớ lâu hơn.",
+    "related": [],
+    "themes": [
+      "khac"
+    ]
+  },
+  {
+    "id": 71,
+    "radical": "无",
+    "pinyin": "wú",
+    "hanviet": "Vô",
+    "meaning": "không có",
+    "strokes": 4,
+    "examples": [],
+    "memory_tip": "Bộ Vô (无) mang nghĩa 'không có', gồm 4 nét. Hãy thử liên tưởng hình dáng của '无' với ý nghĩa 'không có' để khắc sâu vào trí nhớ — viết tay bộ thủ này 5 lần trong khi đọc to pinyin sẽ giúp bạn nhớ lâu hơn.",
+    "related": [],
+    "themes": [
+      "khac"
+    ]
+  },
+  {
+    "id": 72,
+    "radical": "日",
+    "pinyin": "rì",
+    "hanviet": "Nhật",
+    "meaning": "mặt trời, ngày",
+    "strokes": 4,
+    "examples": [
+      {
+        "char": "明",
+        "pinyin": "míng",
+        "meaning": "sáng"
+      },
+      {
+        "char": "时",
+        "pinyin": "shí",
+        "meaning": "thời gian"
+      },
+      {
+        "char": "早",
+        "pinyin": "zǎo",
+        "meaning": "sớm"
+      }
+    ],
+    "memory_tip": "日 là hình ô vuông có một nét ngang ở giữa, tượng trưng mặt trời — chữ 明 (sáng) = 日 + 月 (trăng) nghĩa là mặt trời và mặt trăng cùng chiếu sáng.",
+    "related": [],
+    "themes": [
+      "khac"
+    ]
+  },
+  {
+    "id": 73,
+    "radical": "曰",
+    "pinyin": "yuē",
+    "hanviet": "Viết",
+    "meaning": "nói rằng",
+    "strokes": 4,
+    "examples": [],
+    "memory_tip": "Bộ Viết (曰) mang nghĩa 'nói rằng', gồm 4 nét. Hãy thử liên tưởng hình dáng của '曰' với ý nghĩa 'nói rằng' để khắc sâu vào trí nhớ — viết tay bộ thủ này 5 lần trong khi đọc to pinyin sẽ giúp bạn nhớ lâu hơn.",
+    "related": [],
+    "themes": [
+      "ngon-ngu-am-thanh"
+    ]
+  },
+  {
+    "id": 74,
+    "radical": "月",
+    "pinyin": "yuè",
+    "hanviet": "Nguyệt",
+    "meaning": "mặt trăng, tháng",
+    "strokes": 4,
+    "examples": [
+      {
+        "char": "有",
+        "pinyin": "yǒu",
+        "meaning": "có"
+      },
+      {
+        "char": "朋",
+        "pinyin": "péng",
+        "meaning": "bạn"
+      },
+      {
+        "char": "期",
+        "pinyin": "qī",
+        "meaning": "kỳ hạn"
+      }
+    ],
+    "memory_tip": "月 vẽ hình lưỡi liềm của trăng khuyết — khi đứng cạnh một số chữ, dễ nhầm với bộ Nhục (thịt) vì hình dạng giống nhau.",
+    "related": [
+      9,
+      10,
+      44,
+      61,
+      64,
+      109
+    ],
+    "themes": [
+      "khac"
+    ]
+  },
+  {
+    "id": 75,
+    "radical": "木",
+    "pinyin": "mù",
+    "hanviet": "Mộc",
+    "meaning": "cây gỗ",
+    "strokes": 4,
+    "examples": [
+      {
+        "char": "林",
+        "pinyin": "lín",
+        "meaning": "rừng"
+      },
+      {
+        "char": "树",
+        "pinyin": "shù",
+        "meaning": "cây"
+      },
+      {
+        "char": "桌",
+        "pinyin": "zhuō",
+        "meaning": "cái bàn"
+      }
+    ],
+    "memory_tip": "木 là hình cây có rễ, thân, cành — hai chữ Mộc ghép lại 林 nghĩa là 'rừng nhỏ', ba chữ 森 nghĩa là 'rừng rậm'.",
+    "related": [
+      118,
+      140
+    ],
+    "themes": [
+      "thuc-vat"
+    ]
+  },
+  {
+    "id": 76,
+    "radical": "欠",
+    "pinyin": "qiàn",
+    "hanviet": "Khiếm",
+    "meaning": "thiếu, ngáp",
+    "strokes": 4,
+    "examples": [],
+    "memory_tip": "Bộ Khiếm (欠) mang nghĩa 'thiếu, ngáp', gồm 4 nét. Hãy thử liên tưởng hình dáng của '欠' với ý nghĩa 'thiếu, ngáp' để khắc sâu vào trí nhớ — viết tay bộ thủ này 5 lần trong khi đọc to pinyin sẽ giúp bạn nhớ lâu hơn.",
+    "related": [],
+    "themes": [
+      "khac"
+    ]
+  },
+  {
+    "id": 77,
+    "radical": "止",
+    "pinyin": "zhǐ",
+    "hanviet": "Chỉ",
+    "meaning": "dừng lại",
+    "strokes": 4,
+    "examples": [],
+    "memory_tip": "Bộ Chỉ (止) mang nghĩa 'dừng lại', gồm 4 nét. Hãy thử liên tưởng hình dáng của '止' với ý nghĩa 'dừng lại' để khắc sâu vào trí nhớ — viết tay bộ thủ này 5 lần trong khi đọc to pinyin sẽ giúp bạn nhớ lâu hơn.",
+    "related": [],
+    "themes": [
+      "khac"
+    ]
+  },
+  {
+    "id": 78,
+    "radical": "歹",
+    "pinyin": "dǎi",
+    "hanviet": "Đãi",
+    "meaning": "xương tàn, xấu",
+    "strokes": 4,
+    "examples": [],
+    "memory_tip": "Bộ Đãi (歹) mang nghĩa 'xương tàn, xấu', gồm 4 nét. Hãy thử liên tưởng hình dáng của '歹' với ý nghĩa 'xương tàn, xấu' để khắc sâu vào trí nhớ — viết tay bộ thủ này 5 lần trong khi đọc to pinyin sẽ giúp bạn nhớ lâu hơn.",
+    "related": [],
+    "themes": [
+      "khac"
+    ]
+  },
+  {
+    "id": 79,
+    "radical": "殳",
+    "pinyin": "shū",
+    "hanviet": "Thù",
+    "meaning": "cây gậy, binh khí",
+    "strokes": 4,
+    "examples": [],
+    "memory_tip": "Bộ Thù (殳) mang nghĩa 'cây gậy, binh khí', gồm 4 nét. Hãy thử liên tưởng hình dáng của '殳' với ý nghĩa 'cây gậy, binh khí' để khắc sâu vào trí nhớ — viết tay bộ thủ này 5 lần trong khi đọc to pinyin sẽ giúp bạn nhớ lâu hơn.",
+    "related": [],
+    "themes": [
+      "khac"
+    ]
+  },
+  {
+    "id": 80,
+    "radical": "毋",
+    "pinyin": "wú",
+    "hanviet": "Vô",
+    "meaning": "chớ, đừng",
+    "strokes": 4,
+    "examples": [],
+    "memory_tip": "Bộ Vô (毋) mang nghĩa 'chớ, đừng', gồm 4 nét. Hãy thử liên tưởng hình dáng của '毋' với ý nghĩa 'chớ, đừng' để khắc sâu vào trí nhớ — viết tay bộ thủ này 5 lần trong khi đọc to pinyin sẽ giúp bạn nhớ lâu hơn.",
+    "related": [],
+    "themes": [
+      "khac"
+    ]
+  },
+  {
+    "id": 81,
+    "radical": "比",
+    "pinyin": "bǐ",
+    "hanviet": "Tỷ",
+    "meaning": "so sánh",
+    "strokes": 4,
+    "examples": [],
+    "memory_tip": "Bộ Tỷ (比) mang nghĩa 'so sánh', gồm 4 nét. Hãy thử liên tưởng hình dáng của '比' với ý nghĩa 'so sánh' để khắc sâu vào trí nhớ — viết tay bộ thủ này 5 lần trong khi đọc to pinyin sẽ giúp bạn nhớ lâu hơn.",
+    "related": [],
+    "themes": [
+      "khac"
+    ]
+  },
+  {
+    "id": 82,
+    "radical": "毛",
+    "pinyin": "máo",
+    "hanviet": "Mao",
+    "meaning": "lông",
+    "strokes": 4,
+    "examples": [],
+    "memory_tip": "Bộ Mao (毛) mang nghĩa 'lông', gồm 4 nét. Hãy thử liên tưởng hình dáng của '毛' với ý nghĩa 'lông' để khắc sâu vào trí nhớ — viết tay bộ thủ này 5 lần trong khi đọc to pinyin sẽ giúp bạn nhớ lâu hơn.",
+    "related": [],
+    "themes": [
+      "khac"
+    ]
+  },
+  {
+    "id": 83,
+    "radical": "氏",
+    "pinyin": "shì",
+    "hanviet": "Thị",
+    "meaning": "họ, dòng tộc",
+    "strokes": 4,
+    "examples": [],
+    "memory_tip": "Bộ Thị (氏) mang nghĩa 'họ, dòng tộc', gồm 4 nét. Hãy thử liên tưởng hình dáng của '氏' với ý nghĩa 'họ, dòng tộc' để khắc sâu vào trí nhớ — viết tay bộ thủ này 5 lần trong khi đọc to pinyin sẽ giúp bạn nhớ lâu hơn.",
+    "related": [],
+    "themes": [
+      "con-nguoi"
+    ]
+  },
+  {
+    "id": 84,
+    "radical": "气",
+    "pinyin": "qì",
+    "hanviet": "Khí",
+    "meaning": "hơi, khí",
+    "strokes": 4,
+    "examples": [],
+    "memory_tip": "Bộ Khí (气) mang nghĩa 'hơi, khí', gồm 4 nét. Hãy thử liên tưởng hình dáng của '气' với ý nghĩa 'hơi, khí' để khắc sâu vào trí nhớ — viết tay bộ thủ này 5 lần trong khi đọc to pinyin sẽ giúp bạn nhớ lâu hơn.",
+    "related": [],
+    "themes": [
+      "thien-nhien"
+    ]
+  },
+  {
+    "id": 85,
+    "radical": "水",
+    "pinyin": "shuǐ",
+    "hanviet": "Thủy",
+    "meaning": "nước",
+    "strokes": 4,
+    "examples": [
+      {
+        "char": "河",
+        "pinyin": "hé",
+        "meaning": "sông"
+      },
+      {
+        "char": "汉",
+        "pinyin": "hàn",
+        "meaning": "(nhà Hán)"
+      },
+      {
+        "char": "洗",
+        "pinyin": "xǐ",
+        "meaning": "rửa"
+      }
+    ],
+    "memory_tip": "水 (dạng đứng cạnh là 氵) mô phỏng dòng nước chảy uốn lượn — ba chấm nước bên trái luôn gợi ý đến chất lỏng.",
+    "related": [
+      86
+    ],
+    "themes": [
+      "thien-nhien"
+    ]
+  },
+  {
+    "id": 86,
+    "radical": "火",
+    "pinyin": "huǒ",
+    "hanviet": "Hỏa",
+    "meaning": "lửa",
+    "strokes": 4,
+    "examples": [
+      {
+        "char": "烧",
+        "pinyin": "shāo",
+        "meaning": "đốt"
+      },
+      {
+        "char": "热",
+        "pinyin": "rè",
+        "meaning": "nóng"
+      },
+      {
+        "char": "灯",
+        "pinyin": "dēng",
+        "meaning": "đèn"
+      }
+    ],
+    "memory_tip": "火 vẽ ngọn lửa đang bốc cháy với các tia lửa hai bên — khi ở đáy chữ chuyển thành bốn chấm 灬 (giống bốn tia lửa nhỏ).",
+    "related": [
+      85
+    ],
+    "themes": [
+      "thien-nhien"
+    ]
+  },
+  {
+    "id": 87,
+    "radical": "爪",
+    "pinyin": "zhǎo",
+    "hanviet": "Trảo",
+    "meaning": "móng vuốt",
+    "strokes": 4,
+    "examples": [],
+    "memory_tip": "Bộ Trảo (爪) mang nghĩa 'móng vuốt', gồm 4 nét. Hãy thử liên tưởng hình dáng của '爪' với ý nghĩa 'móng vuốt' để khắc sâu vào trí nhớ — viết tay bộ thủ này 5 lần trong khi đọc to pinyin sẽ giúp bạn nhớ lâu hơn.",
+    "related": [],
+    "themes": [
+      "khac"
+    ]
+  },
+  {
+    "id": 88,
+    "radical": "父",
+    "pinyin": "fù",
+    "hanviet": "Phụ",
+    "meaning": "cha",
+    "strokes": 4,
+    "examples": [],
+    "memory_tip": "Bộ Phụ (父) mang nghĩa 'cha', gồm 4 nét. Hãy thử liên tưởng hình dáng của '父' với ý nghĩa 'cha' để khắc sâu vào trí nhớ — viết tay bộ thủ này 5 lần trong khi đọc to pinyin sẽ giúp bạn nhớ lâu hơn.",
+    "related": [],
+    "themes": [
+      "khac"
+    ]
+  },
+  {
+    "id": 89,
+    "radical": "爻",
+    "pinyin": "yáo",
+    "hanviet": "Hào",
+    "meaning": "hào (trong Kinh Dịch)",
+    "strokes": 4,
+    "examples": [],
+    "memory_tip": "Bộ Hào (爻) mang nghĩa 'hào (trong Kinh Dịch)', gồm 4 nét. Hãy thử liên tưởng hình dáng của '爻' với ý nghĩa 'hào (trong Kinh Dịch)' để khắc sâu vào trí nhớ — viết tay bộ thủ này 5 lần trong khi đọc to pinyin sẽ giúp bạn nhớ lâu hơn.",
+    "related": [],
+    "themes": [
+      "khac"
+    ]
+  },
+  {
+    "id": 90,
+    "radical": "爿",
+    "pinyin": "qiáng",
+    "hanviet": "Tường",
+    "meaning": "mảnh gỗ tách đôi (giường)",
+    "strokes": 4,
+    "examples": [],
+    "memory_tip": "Bộ Tường (爿) mang nghĩa 'mảnh gỗ tách đôi (giường)', gồm 4 nét. Hãy thử liên tưởng hình dáng của '爿' với ý nghĩa 'mảnh gỗ tách đôi (giường)' để khắc sâu vào trí nhớ — viết tay bộ thủ này 5 lần trong khi đọc to pinyin sẽ giúp bạn nhớ lâu hơn.",
+    "related": [],
+    "themes": [
+      "khac"
+    ]
+  },
+  {
+    "id": 91,
+    "radical": "片",
+    "pinyin": "piàn",
+    "hanviet": "Phiến",
+    "meaning": "mảnh, lát mỏng",
+    "strokes": 4,
+    "examples": [],
+    "memory_tip": "Bộ Phiến (片) mang nghĩa 'mảnh, lát mỏng', gồm 4 nét. Hãy thử liên tưởng hình dáng của '片' với ý nghĩa 'mảnh, lát mỏng' để khắc sâu vào trí nhớ — viết tay bộ thủ này 5 lần trong khi đọc to pinyin sẽ giúp bạn nhớ lâu hơn.",
+    "related": [],
+    "themes": [
+      "khac"
+    ]
+  },
+  {
+    "id": 92,
+    "radical": "牙",
+    "pinyin": "yá",
+    "hanviet": "Nha",
+    "meaning": "răng nanh",
+    "strokes": 4,
+    "examples": [],
+    "memory_tip": "Bộ Nha (牙) mang nghĩa 'răng nanh', gồm 4 nét. Hãy thử liên tưởng hình dáng của '牙' với ý nghĩa 'răng nanh' để khắc sâu vào trí nhớ — viết tay bộ thủ này 5 lần trong khi đọc to pinyin sẽ giúp bạn nhớ lâu hơn.",
+    "related": [],
+    "themes": [
+      "khac"
+    ]
+  },
+  {
+    "id": 93,
+    "radical": "牛",
+    "pinyin": "niú",
+    "hanviet": "Ngưu",
+    "meaning": "con trâu, bò",
+    "strokes": 4,
+    "examples": [
+      {
+        "char": "特",
+        "pinyin": "tè",
+        "meaning": "đặc biệt"
+      },
+      {
+        "char": "牧",
+        "pinyin": "mù",
+        "meaning": "chăn nuôi"
+      }
+    ],
+    "memory_tip": "牛 là hình đầu trâu nhìn từ trước với hai sừng cong — gắn liền với gia súc, nông nghiệp.",
+    "related": [
+      94,
+      142,
+      152,
+      153,
+      187,
+      195
+    ],
+    "themes": [
+      "dong-vat"
+    ]
+  },
+  {
+    "id": 94,
+    "radical": "犬",
+    "pinyin": "quǎn",
+    "hanviet": "Khuyển",
+    "meaning": "con chó",
+    "strokes": 4,
+    "examples": [
+      {
+        "char": "状",
+        "pinyin": "zhuàng",
+        "meaning": "hình dạng"
+      },
+      {
+        "char": "猫",
+        "pinyin": "māo",
+        "meaning": "con mèo"
+      }
+    ],
+    "memory_tip": "犬 vẽ hình con chó với đuôi cong lên — khi đứng cạnh trở thành 犭, xuất hiện ở nhiều tên loài thú.",
+    "related": [
+      93,
+      142,
+      152,
+      153,
+      187,
+      195
+    ],
+    "themes": [
+      "dong-vat"
+    ]
+  },
+  {
+    "id": 95,
+    "radical": "玄",
+    "pinyin": "xuán",
+    "hanviet": "Huyền",
+    "meaning": "màu đen huyền, sâu xa",
+    "strokes": 5,
+    "examples": [],
+    "memory_tip": "Bộ Huyền (玄) mang nghĩa 'màu đen huyền, sâu xa', gồm 5 nét. Hãy thử liên tưởng hình dáng của '玄' với ý nghĩa 'màu đen huyền, sâu xa' để khắc sâu vào trí nhớ — viết tay bộ thủ này 5 lần trong khi đọc to pinyin sẽ giúp bạn nhớ lâu hơn.",
+    "related": [],
+    "themes": [
+      "khac"
+    ]
+  },
+  {
+    "id": 96,
+    "radical": "玉",
+    "pinyin": "yù",
+    "hanviet": "Ngọc",
+    "meaning": "ngọc quý",
+    "strokes": 5,
+    "examples": [
+      {
+        "char": "玩",
+        "pinyin": "wán",
+        "meaning": "chơi"
+      },
+      {
+        "char": "班",
+        "pinyin": "bān",
+        "meaning": "lớp học"
+      }
+    ],
+    "memory_tip": "玉 giống chữ Vương (王 - vua) nhưng có thêm một chấm nhỏ, tượng trưng viên ngọc quý được vua đeo.",
+    "related": [],
+    "themes": [
+      "thien-nhien"
+    ]
+  },
+  {
+    "id": 97,
+    "radical": "瓜",
+    "pinyin": "guā",
+    "hanviet": "Qua",
+    "meaning": "quả dưa",
+    "strokes": 5,
+    "examples": [],
+    "memory_tip": "Bộ Qua (瓜) mang nghĩa 'quả dưa', gồm 5 nét. Hãy thử liên tưởng hình dáng của '瓜' với ý nghĩa 'quả dưa' để khắc sâu vào trí nhớ — viết tay bộ thủ này 5 lần trong khi đọc to pinyin sẽ giúp bạn nhớ lâu hơn.",
+    "related": [],
+    "themes": [
+      "khac"
+    ]
+  },
+  {
+    "id": 98,
+    "radical": "瓦",
+    "pinyin": "wǎ",
+    "hanviet": "Ngõa",
+    "meaning": "ngói",
+    "strokes": 5,
+    "examples": [],
+    "memory_tip": "Bộ Ngõa (瓦) mang nghĩa 'ngói', gồm 5 nét. Hãy thử liên tưởng hình dáng của '瓦' với ý nghĩa 'ngói' để khắc sâu vào trí nhớ — viết tay bộ thủ này 5 lần trong khi đọc to pinyin sẽ giúp bạn nhớ lâu hơn.",
+    "related": [],
+    "themes": [
+      "khac"
+    ]
+  },
+  {
+    "id": 99,
+    "radical": "甘",
+    "pinyin": "gān",
+    "hanviet": "Cam",
+    "meaning": "ngọt",
+    "strokes": 5,
+    "examples": [],
+    "memory_tip": "Bộ Cam (甘) mang nghĩa 'ngọt', gồm 5 nét. Hãy thử liên tưởng hình dáng của '甘' với ý nghĩa 'ngọt' để khắc sâu vào trí nhớ — viết tay bộ thủ này 5 lần trong khi đọc to pinyin sẽ giúp bạn nhớ lâu hơn.",
+    "related": [],
+    "themes": [
+      "khac"
+    ]
+  },
+  {
+    "id": 100,
+    "radical": "生",
+    "pinyin": "shēng",
+    "hanviet": "Sinh",
+    "meaning": "sinh ra, sự sống",
+    "strokes": 5,
+    "examples": [],
+    "memory_tip": "Bộ Sinh (生) mang nghĩa 'sinh ra, sự sống', gồm 5 nét. Hãy thử liên tưởng hình dáng của '生' với ý nghĩa 'sinh ra, sự sống' để khắc sâu vào trí nhớ — viết tay bộ thủ này 5 lần trong khi đọc to pinyin sẽ giúp bạn nhớ lâu hơn.",
+    "related": [],
+    "themes": [
+      "khac"
+    ]
+  },
+  {
+    "id": 101,
+    "radical": "用",
+    "pinyin": "yòng",
+    "hanviet": "Dụng",
+    "meaning": "sử dụng",
+    "strokes": 5,
+    "examples": [],
+    "memory_tip": "Bộ Dụng (用) mang nghĩa 'sử dụng', gồm 5 nét. Hãy thử liên tưởng hình dáng của '用' với ý nghĩa 'sử dụng' để khắc sâu vào trí nhớ — viết tay bộ thủ này 5 lần trong khi đọc to pinyin sẽ giúp bạn nhớ lâu hơn.",
+    "related": [],
+    "themes": [
+      "khac"
+    ]
+  },
+  {
+    "id": 102,
+    "radical": "田",
+    "pinyin": "tián",
+    "hanviet": "Điền",
+    "meaning": "ruộng",
+    "strokes": 5,
+    "examples": [],
+    "memory_tip": "Bộ Điền (田) mang nghĩa 'ruộng', gồm 5 nét. Hãy thử liên tưởng hình dáng của '田' với ý nghĩa 'ruộng' để khắc sâu vào trí nhớ — viết tay bộ thủ này 5 lần trong khi đọc to pinyin sẽ giúp bạn nhớ lâu hơn.",
+    "related": [],
+    "themes": [
+      "thuc-vat"
+    ]
+  },
+  {
+    "id": 103,
+    "radical": "疋",
+    "pinyin": "pǐ",
+    "hanviet": "Thất",
+    "meaning": "tấm vải, chân",
+    "strokes": 5,
+    "examples": [],
+    "memory_tip": "Bộ Thất (疋) mang nghĩa 'tấm vải, chân', gồm 5 nét. Hãy thử liên tưởng hình dáng của '疋' với ý nghĩa 'tấm vải, chân' để khắc sâu vào trí nhớ — viết tay bộ thủ này 5 lần trong khi đọc to pinyin sẽ giúp bạn nhớ lâu hơn.",
+    "related": [],
+    "themes": [
+      "khac"
+    ]
+  },
+  {
+    "id": 104,
+    "radical": "疒",
+    "pinyin": "nè",
+    "hanviet": "Nạch",
+    "meaning": "bệnh tật",
+    "strokes": 5,
+    "examples": [],
+    "memory_tip": "Bộ Nạch (疒) mang nghĩa 'bệnh tật', gồm 5 nét. Hãy thử liên tưởng hình dáng của '疒' với ý nghĩa 'bệnh tật' để khắc sâu vào trí nhớ — viết tay bộ thủ này 5 lần trong khi đọc to pinyin sẽ giúp bạn nhớ lâu hơn.",
+    "related": [],
+    "themes": [
+      "khac"
+    ]
+  },
+  {
+    "id": 105,
+    "radical": "癶",
+    "pinyin": "bō",
+    "hanviet": "Bát",
+    "meaning": "hai chân bước ngược nhau",
+    "strokes": 5,
+    "examples": [],
+    "memory_tip": "Bộ Bát (癶) mang nghĩa 'hai chân bước ngược nhau', gồm 5 nét. Hãy thử liên tưởng hình dáng của '癶' với ý nghĩa 'hai chân bước ngược nhau' để khắc sâu vào trí nhớ — viết tay bộ thủ này 5 lần trong khi đọc to pinyin sẽ giúp bạn nhớ lâu hơn.",
+    "related": [],
+    "themes": [
+      "khac"
+    ]
+  },
+  {
+    "id": 106,
+    "radical": "白",
+    "pinyin": "bái",
+    "hanviet": "Bạch",
+    "meaning": "màu trắng",
+    "strokes": 5,
+    "examples": [],
+    "memory_tip": "Bộ Bạch (白) mang nghĩa 'màu trắng', gồm 5 nét. Hãy thử liên tưởng hình dáng của '白' với ý nghĩa 'màu trắng' để khắc sâu vào trí nhớ — viết tay bộ thủ này 5 lần trong khi đọc to pinyin sẽ giúp bạn nhớ lâu hơn.",
+    "related": [],
+    "themes": [
+      "khac"
+    ]
+  },
+  {
+    "id": 107,
+    "radical": "皮",
+    "pinyin": "pí",
+    "hanviet": "Bì",
+    "meaning": "da",
+    "strokes": 5,
+    "examples": [],
+    "memory_tip": "Bộ Bì (皮) mang nghĩa 'da', gồm 5 nét. Hãy thử liên tưởng hình dáng của '皮' với ý nghĩa 'da' để khắc sâu vào trí nhớ — viết tay bộ thủ này 5 lần trong khi đọc to pinyin sẽ giúp bạn nhớ lâu hơn.",
+    "related": [],
+    "themes": [
+      "khac"
+    ]
+  },
+  {
+    "id": 108,
+    "radical": "皿",
+    "pinyin": "mǐn",
+    "hanviet": "Mãnh",
+    "meaning": "đồ đựng, bát đĩa",
+    "strokes": 5,
+    "examples": [],
+    "memory_tip": "Bộ Mãnh (皿) mang nghĩa 'đồ đựng, bát đĩa', gồm 5 nét. Hãy thử liên tưởng hình dáng của '皿' với ý nghĩa 'đồ đựng, bát đĩa' để khắc sâu vào trí nhớ — viết tay bộ thủ này 5 lần trong khi đọc to pinyin sẽ giúp bạn nhớ lâu hơn.",
+    "related": [],
+    "themes": [
+      "khac"
+    ]
+  },
+  {
+    "id": 109,
+    "radical": "目",
+    "pinyin": "mù",
+    "hanviet": "Mục",
+    "meaning": "con mắt",
+    "strokes": 5,
+    "examples": [
+      {
+        "char": "看",
+        "pinyin": "kàn",
+        "meaning": "xem"
+      },
+      {
+        "char": "眼",
+        "pinyin": "yǎn",
+        "meaning": "mắt"
+      },
+      {
+        "char": "睡",
+        "pinyin": "shuì",
+        "meaning": "ngủ"
+      }
+    ],
+    "memory_tip": "目 là hình con mắt dựng đứng với lòng đen ở giữa — các chữ có bộ này đều liên quan tới nhìn, quan sát.",
+    "related": [
+      9,
+      10,
+      44,
+      61,
+      64,
+      74
+    ],
+    "themes": [
+      "con-nguoi"
+    ]
+  },
+  {
+    "id": 110,
+    "radical": "矛",
+    "pinyin": "máo",
+    "hanviet": "Mâu",
+    "meaning": "cây mâu, giáo",
+    "strokes": 5,
+    "examples": [],
+    "memory_tip": "Bộ Mâu (矛) mang nghĩa 'cây mâu, giáo', gồm 5 nét. Hãy thử liên tưởng hình dáng của '矛' với ý nghĩa 'cây mâu, giáo' để khắc sâu vào trí nhớ — viết tay bộ thủ này 5 lần trong khi đọc to pinyin sẽ giúp bạn nhớ lâu hơn.",
+    "related": [],
+    "themes": [
+      "khac"
+    ]
+  },
+  {
+    "id": 111,
+    "radical": "矢",
+    "pinyin": "shǐ",
+    "hanviet": "Thỉ",
+    "meaning": "mũi tên",
+    "strokes": 5,
+    "examples": [],
+    "memory_tip": "Bộ Thỉ (矢) mang nghĩa 'mũi tên', gồm 5 nét. Hãy thử liên tưởng hình dáng của '矢' với ý nghĩa 'mũi tên' để khắc sâu vào trí nhớ — viết tay bộ thủ này 5 lần trong khi đọc to pinyin sẽ giúp bạn nhớ lâu hơn.",
+    "related": [],
+    "themes": [
+      "khac"
+    ]
+  },
+  {
+    "id": 112,
+    "radical": "石",
+    "pinyin": "shí",
+    "hanviet": "Thạch",
+    "meaning": "đá",
+    "strokes": 5,
+    "examples": [
+      {
+        "char": "研",
+        "pinyin": "yán",
+        "meaning": "nghiên cứu"
+      },
+      {
+        "char": "破",
+        "pinyin": "pò",
+        "meaning": "vỡ"
+      }
+    ],
+    "memory_tip": "Bộ Thạch (石) mang nghĩa 'đá', gồm 5 nét. Hãy thử liên tưởng hình dáng của '石' với ý nghĩa 'đá' để khắc sâu vào trí nhớ — viết tay bộ thủ này 5 lần trong khi đọc to pinyin sẽ giúp bạn nhớ lâu hơn.",
+    "related": [],
+    "themes": [
+      "thien-nhien"
+    ]
+  },
+  {
+    "id": 113,
+    "radical": "示",
+    "pinyin": "shì",
+    "hanviet": "Thị",
+    "meaning": "bàn thờ, chỉ bảo",
+    "strokes": 5,
+    "examples": [],
+    "memory_tip": "Bộ Thị (示) mang nghĩa 'bàn thờ, chỉ bảo', gồm 5 nét. Hãy thử liên tưởng hình dáng của '示' với ý nghĩa 'bàn thờ, chỉ bảo' để khắc sâu vào trí nhớ — viết tay bộ thủ này 5 lần trong khi đọc to pinyin sẽ giúp bạn nhớ lâu hơn.",
+    "related": [],
+    "themes": [
+      "khac"
+    ]
+  },
+  {
+    "id": 114,
+    "radical": "禸",
+    "pinyin": "róu",
+    "hanviet": "Nhựu",
+    "meaning": "dấu chân thú",
+    "strokes": 5,
+    "examples": [],
+    "memory_tip": "Bộ Nhựu (禸) mang nghĩa 'dấu chân thú', gồm 5 nét. Hãy thử liên tưởng hình dáng của '禸' với ý nghĩa 'dấu chân thú' để khắc sâu vào trí nhớ — viết tay bộ thủ này 5 lần trong khi đọc to pinyin sẽ giúp bạn nhớ lâu hơn.",
+    "related": [],
+    "themes": [
+      "khac"
+    ]
+  },
+  {
+    "id": 115,
+    "radical": "禾",
+    "pinyin": "hé",
+    "hanviet": "Hòa",
+    "meaning": "lúa",
+    "strokes": 5,
+    "examples": [],
+    "memory_tip": "Bộ Hòa (禾) mang nghĩa 'lúa', gồm 5 nét. Hãy thử liên tưởng hình dáng của '禾' với ý nghĩa 'lúa' để khắc sâu vào trí nhớ — viết tay bộ thủ này 5 lần trong khi đọc to pinyin sẽ giúp bạn nhớ lâu hơn.",
+    "related": [],
+    "themes": [
+      "thuc-vat"
+    ]
+  },
+  {
+    "id": 116,
+    "radical": "穴",
+    "pinyin": "xué",
+    "hanviet": "Huyệt",
+    "meaning": "hang, lỗ",
+    "strokes": 5,
+    "examples": [],
+    "memory_tip": "Bộ Huyệt (穴) mang nghĩa 'hang, lỗ', gồm 5 nét. Hãy thử liên tưởng hình dáng của '穴' với ý nghĩa 'hang, lỗ' để khắc sâu vào trí nhớ — viết tay bộ thủ này 5 lần trong khi đọc to pinyin sẽ giúp bạn nhớ lâu hơn.",
+    "related": [],
+    "themes": [
+      "khac"
+    ]
+  },
+  {
+    "id": 117,
+    "radical": "立",
+    "pinyin": "lì",
+    "hanviet": "Lập",
+    "meaning": "đứng",
+    "strokes": 5,
+    "examples": [],
+    "memory_tip": "Bộ Lập (立) mang nghĩa 'đứng', gồm 5 nét. Hãy thử liên tưởng hình dáng của '立' với ý nghĩa 'đứng' để khắc sâu vào trí nhớ — viết tay bộ thủ này 5 lần trong khi đọc to pinyin sẽ giúp bạn nhớ lâu hơn.",
+    "related": [],
+    "themes": [
+      "khac"
+    ]
+  },
+  {
+    "id": 118,
+    "radical": "竹",
+    "pinyin": "zhú",
+    "hanviet": "Trúc",
+    "meaning": "cây tre",
+    "strokes": 6,
+    "examples": [
+      {
+        "char": "笑",
+        "pinyin": "xiào",
+        "meaning": "cười"
+      },
+      {
+        "char": "第",
+        "pinyin": "dì",
+        "meaning": "thứ tự"
+      },
+      {
+        "char": "等",
+        "pinyin": "děng",
+        "meaning": "chờ"
+      }
+    ],
+    "memory_tip": "竹 vẽ hai nhánh tre với lá rủ xuống hai bên — khi ở trên đầu chữ trở thành ⺮, gợi các vật làm từ tre như sách, đũa, giỏ.",
+    "related": [
+      75,
+      140
+    ],
+    "themes": [
+      "thuc-vat"
+    ]
+  },
+  {
+    "id": 119,
+    "radical": "米",
+    "pinyin": "mǐ",
+    "hanviet": "Mễ",
+    "meaning": "gạo",
+    "strokes": 6,
+    "examples": [],
+    "memory_tip": "Bộ Mễ (米) mang nghĩa 'gạo', gồm 6 nét. Hãy thử liên tưởng hình dáng của '米' với ý nghĩa 'gạo' để khắc sâu vào trí nhớ — viết tay bộ thủ này 5 lần trong khi đọc to pinyin sẽ giúp bạn nhớ lâu hơn.",
+    "related": [],
+    "themes": [
+      "khac"
+    ]
+  },
+  {
+    "id": 120,
+    "radical": "糸",
+    "pinyin": "mì",
+    "hanviet": "Mịch",
+    "meaning": "sợi tơ nhỏ",
+    "strokes": 6,
+    "examples": [
+      {
+        "char": "红",
+        "pinyin": "hóng",
+        "meaning": "màu đỏ"
+      },
+      {
+        "char": "给",
+        "pinyin": "gěi",
+        "meaning": "cho"
+      },
+      {
+        "char": "经",
+        "pinyin": "jīng",
+        "meaning": "trải qua"
+      }
+    ],
+    "memory_tip": "Bộ Mịch (糸) mang nghĩa 'sợi tơ nhỏ', gồm 6 nét. Hãy thử liên tưởng hình dáng của '糸' với ý nghĩa 'sợi tơ nhỏ' để khắc sâu vào trí nhớ — viết tay bộ thủ này 5 lần trong khi đọc to pinyin sẽ giúp bạn nhớ lâu hơn.",
+    "related": [],
+    "themes": [
+      "khac"
+    ]
+  },
+  {
+    "id": 121,
+    "radical": "缶",
+    "pinyin": "fǒu",
+    "hanviet": "Phẫu",
+    "meaning": "cái vò, chum sành",
+    "strokes": 6,
+    "examples": [],
+    "memory_tip": "Bộ Phẫu (缶) mang nghĩa 'cái vò, chum sành', gồm 6 nét. Hãy thử liên tưởng hình dáng của '缶' với ý nghĩa 'cái vò, chum sành' để khắc sâu vào trí nhớ — viết tay bộ thủ này 5 lần trong khi đọc to pinyin sẽ giúp bạn nhớ lâu hơn.",
+    "related": [],
+    "themes": [
+      "khac"
+    ]
+  },
+  {
+    "id": 122,
+    "radical": "网",
+    "pinyin": "wǎng",
+    "hanviet": "Võng",
+    "meaning": "cái lưới",
+    "strokes": 6,
+    "examples": [],
+    "memory_tip": "Bộ Võng (网) mang nghĩa 'cái lưới', gồm 6 nét. Hãy thử liên tưởng hình dáng của '网' với ý nghĩa 'cái lưới' để khắc sâu vào trí nhớ — viết tay bộ thủ này 5 lần trong khi đọc to pinyin sẽ giúp bạn nhớ lâu hơn.",
+    "related": [],
+    "themes": [
+      "khac"
+    ]
+  },
+  {
+    "id": 123,
+    "radical": "羊",
+    "pinyin": "yáng",
+    "hanviet": "Dương",
+    "meaning": "con dê, cừu",
+    "strokes": 6,
+    "examples": [],
+    "memory_tip": "Bộ Dương (羊) mang nghĩa 'con dê, cừu', gồm 6 nét. Hãy thử liên tưởng hình dáng của '羊' với ý nghĩa 'con dê, cừu' để khắc sâu vào trí nhớ — viết tay bộ thủ này 5 lần trong khi đọc to pinyin sẽ giúp bạn nhớ lâu hơn.",
+    "related": [],
+    "themes": [
+      "khac"
+    ]
+  },
+  {
+    "id": 124,
+    "radical": "羽",
+    "pinyin": "yǔ",
+    "hanviet": "Vũ",
+    "meaning": "lông vũ, cánh chim",
+    "strokes": 6,
+    "examples": [
+      {
+        "char": "习",
+        "pinyin": "xí",
+        "meaning": "luyện tập"
+      },
+      {
+        "char": "翻",
+        "pinyin": "fān",
+        "meaning": "lật, dịch"
+      }
+    ],
+    "memory_tip": "Bộ Vũ (羽) mang nghĩa 'lông vũ, cánh chim', gồm 6 nét. Hãy thử liên tưởng hình dáng của '羽' với ý nghĩa 'lông vũ, cánh chim' để khắc sâu vào trí nhớ — viết tay bộ thủ này 5 lần trong khi đọc to pinyin sẽ giúp bạn nhớ lâu hơn.",
+    "related": [],
+    "themes": [
+      "khac"
+    ]
+  },
+  {
+    "id": 125,
+    "radical": "老",
+    "pinyin": "lǎo",
+    "hanviet": "Lão",
+    "meaning": "già",
+    "strokes": 6,
+    "examples": [],
+    "memory_tip": "Bộ Lão (老) mang nghĩa 'già', gồm 6 nét. Hãy thử liên tưởng hình dáng của '老' với ý nghĩa 'già' để khắc sâu vào trí nhớ — viết tay bộ thủ này 5 lần trong khi đọc to pinyin sẽ giúp bạn nhớ lâu hơn.",
+    "related": [],
+    "themes": [
+      "khac"
+    ]
+  },
+  {
+    "id": 126,
+    "radical": "而",
+    "pinyin": "ér",
+    "hanviet": "Nhi",
+    "meaning": "mà, và (liên từ), râu",
+    "strokes": 6,
+    "examples": [],
+    "memory_tip": "Bộ Nhi (而) mang nghĩa 'mà, và (liên từ), râu', gồm 6 nét. Hãy thử liên tưởng hình dáng của '而' với ý nghĩa 'mà, và (liên từ), râu' để khắc sâu vào trí nhớ — viết tay bộ thủ này 5 lần trong khi đọc to pinyin sẽ giúp bạn nhớ lâu hơn.",
+    "related": [],
+    "themes": [
+      "khac"
+    ]
+  },
+  {
+    "id": 127,
+    "radical": "耒",
+    "pinyin": "lěi",
+    "hanviet": "Lỗi",
+    "meaning": "cái cày",
+    "strokes": 6,
+    "examples": [],
+    "memory_tip": "Bộ Lỗi (耒) mang nghĩa 'cái cày', gồm 6 nét. Hãy thử liên tưởng hình dáng của '耒' với ý nghĩa 'cái cày' để khắc sâu vào trí nhớ — viết tay bộ thủ này 5 lần trong khi đọc to pinyin sẽ giúp bạn nhớ lâu hơn.",
+    "related": [],
+    "themes": [
+      "khac"
+    ]
+  },
+  {
+    "id": 128,
+    "radical": "耳",
+    "pinyin": "ěr",
+    "hanviet": "Nhĩ",
+    "meaning": "tai",
+    "strokes": 6,
+    "examples": [],
+    "memory_tip": "Bộ Nhĩ (耳) mang nghĩa 'tai', gồm 6 nét. Hãy thử liên tưởng hình dáng của '耳' với ý nghĩa 'tai' để khắc sâu vào trí nhớ — viết tay bộ thủ này 5 lần trong khi đọc to pinyin sẽ giúp bạn nhớ lâu hơn.",
+    "related": [
+      9,
+      10,
+      44,
+      61,
+      64,
+      74
+    ],
+    "themes": [
+      "con-nguoi"
+    ]
+  },
+  {
+    "id": 129,
+    "radical": "聿",
+    "pinyin": "yù",
+    "hanviet": "Duật",
+    "meaning": "cây bút",
+    "strokes": 6,
+    "examples": [],
+    "memory_tip": "Bộ Duật (聿) mang nghĩa 'cây bút', gồm 6 nét. Hãy thử liên tưởng hình dáng của '聿' với ý nghĩa 'cây bút' để khắc sâu vào trí nhớ — viết tay bộ thủ này 5 lần trong khi đọc to pinyin sẽ giúp bạn nhớ lâu hơn.",
+    "related": [],
+    "themes": [
+      "ngon-ngu-am-thanh"
+    ]
+  },
+  {
+    "id": 130,
+    "radical": "肉",
+    "pinyin": "ròu",
+    "hanviet": "Nhục",
+    "meaning": "thịt",
+    "strokes": 6,
+    "examples": [
+      {
+        "char": "胖",
+        "pinyin": "pàng",
+        "meaning": "béo"
+      },
+      {
+        "char": "脸",
+        "pinyin": "liǎn",
+        "meaning": "khuôn mặt"
+      }
+    ],
+    "memory_tip": "Bộ Nhục (肉) mang nghĩa 'thịt', gồm 6 nét. Hãy thử liên tưởng hình dáng của '肉' với ý nghĩa 'thịt' để khắc sâu vào trí nhớ — viết tay bộ thủ này 5 lần trong khi đọc to pinyin sẽ giúp bạn nhớ lâu hơn.",
+    "related": [
+      9,
+      10,
+      44,
+      61,
+      64,
+      74
+    ],
+    "themes": [
+      "con-nguoi"
+    ]
+  },
+  {
+    "id": 131,
+    "radical": "臣",
+    "pinyin": "chén",
+    "hanviet": "Thần",
+    "meaning": "bề tôi, quan",
+    "strokes": 6,
+    "examples": [],
+    "memory_tip": "Bộ Thần (臣) mang nghĩa 'bề tôi, quan', gồm 6 nét. Hãy thử liên tưởng hình dáng của '臣' với ý nghĩa 'bề tôi, quan' để khắc sâu vào trí nhớ — viết tay bộ thủ này 5 lần trong khi đọc to pinyin sẽ giúp bạn nhớ lâu hơn.",
+    "related": [],
+    "themes": [
+      "khac"
+    ]
+  },
+  {
+    "id": 132,
+    "radical": "自",
+    "pinyin": "zì",
+    "hanviet": "Tự",
+    "meaning": "tự mình, cái mũi",
+    "strokes": 6,
+    "examples": [],
+    "memory_tip": "Bộ Tự (自) mang nghĩa 'tự mình, cái mũi', gồm 6 nét. Hãy thử liên tưởng hình dáng của '自' với ý nghĩa 'tự mình, cái mũi' để khắc sâu vào trí nhớ — viết tay bộ thủ này 5 lần trong khi đọc to pinyin sẽ giúp bạn nhớ lâu hơn.",
+    "related": [
+      9,
+      10,
+      44,
+      61,
+      64,
+      74
+    ],
+    "themes": [
+      "con-nguoi"
+    ]
+  },
+  {
+    "id": 133,
+    "radical": "至",
+    "pinyin": "zhì",
+    "hanviet": "Chí",
+    "meaning": "đến, tới",
+    "strokes": 6,
+    "examples": [],
+    "memory_tip": "Bộ Chí (至) mang nghĩa 'đến, tới', gồm 6 nét. Hãy thử liên tưởng hình dáng của '至' với ý nghĩa 'đến, tới' để khắc sâu vào trí nhớ — viết tay bộ thủ này 5 lần trong khi đọc to pinyin sẽ giúp bạn nhớ lâu hơn.",
+    "related": [],
+    "themes": [
+      "khac"
+    ]
+  },
+  {
+    "id": 134,
+    "radical": "臼",
+    "pinyin": "jiù",
+    "hanviet": "Cữu",
+    "meaning": "cái cối giã gạo",
+    "strokes": 6,
+    "examples": [],
+    "memory_tip": "Bộ Cữu (臼) mang nghĩa 'cái cối giã gạo', gồm 6 nét. Hãy thử liên tưởng hình dáng của '臼' với ý nghĩa 'cái cối giã gạo' để khắc sâu vào trí nhớ — viết tay bộ thủ này 5 lần trong khi đọc to pinyin sẽ giúp bạn nhớ lâu hơn.",
+    "related": [],
+    "themes": [
+      "khac"
+    ]
+  },
+  {
+    "id": 135,
+    "radical": "舌",
+    "pinyin": "shé",
+    "hanviet": "Thiệt",
+    "meaning": "cái lưỡi",
+    "strokes": 6,
+    "examples": [],
+    "memory_tip": "Bộ Thiệt (舌) mang nghĩa 'cái lưỡi', gồm 6 nét. Hãy thử liên tưởng hình dáng của '舌' với ý nghĩa 'cái lưỡi' để khắc sâu vào trí nhớ — viết tay bộ thủ này 5 lần trong khi đọc to pinyin sẽ giúp bạn nhớ lâu hơn.",
+    "related": [],
+    "themes": [
+      "khac"
+    ]
+  },
+  {
+    "id": 136,
+    "radical": "舛",
+    "pinyin": "chuǎn",
+    "hanviet": "Suyễn",
+    "meaning": "trái ngược nhau",
+    "strokes": 6,
+    "examples": [],
+    "memory_tip": "Bộ Suyễn (舛) mang nghĩa 'trái ngược nhau', gồm 6 nét. Hãy thử liên tưởng hình dáng của '舛' với ý nghĩa 'trái ngược nhau' để khắc sâu vào trí nhớ — viết tay bộ thủ này 5 lần trong khi đọc to pinyin sẽ giúp bạn nhớ lâu hơn.",
+    "related": [],
+    "themes": [
+      "khac"
+    ]
+  },
+  {
+    "id": 137,
+    "radical": "舟",
+    "pinyin": "zhōu",
+    "hanviet": "Chu",
+    "meaning": "chiếc thuyền",
+    "strokes": 6,
+    "examples": [],
+    "memory_tip": "舟 mô phỏng hình chiếc thuyền nhỏ nhìn từ bên hông, có mũi và đuôi cong.",
+    "related": [],
+    "themes": [
+      "khac"
+    ]
+  },
+  {
+    "id": 138,
+    "radical": "艮",
+    "pinyin": "gèn",
+    "hanviet": "Cấn",
+    "meaning": "quẻ Cấn, dừng lại",
+    "strokes": 6,
+    "examples": [],
+    "memory_tip": "Bộ Cấn (艮) mang nghĩa 'quẻ Cấn, dừng lại', gồm 6 nét. Hãy thử liên tưởng hình dáng của '艮' với ý nghĩa 'quẻ Cấn, dừng lại' để khắc sâu vào trí nhớ — viết tay bộ thủ này 5 lần trong khi đọc to pinyin sẽ giúp bạn nhớ lâu hơn.",
+    "related": [],
+    "themes": [
+      "khac"
+    ]
+  },
+  {
+    "id": 139,
+    "radical": "色",
+    "pinyin": "sè",
+    "hanviet": "Sắc",
+    "meaning": "màu sắc, vẻ mặt",
+    "strokes": 6,
+    "examples": [],
+    "memory_tip": "Bộ Sắc (色) mang nghĩa 'màu sắc, vẻ mặt', gồm 6 nét. Hãy thử liên tưởng hình dáng của '色' với ý nghĩa 'màu sắc, vẻ mặt' để khắc sâu vào trí nhớ — viết tay bộ thủ này 5 lần trong khi đọc to pinyin sẽ giúp bạn nhớ lâu hơn.",
+    "related": [],
+    "themes": [
+      "khac"
+    ]
+  },
+  {
+    "id": 140,
+    "radical": "艸",
+    "pinyin": "cǎo",
+    "hanviet": "Thảo",
+    "meaning": "cỏ",
+    "strokes": 6,
+    "examples": [
+      {
+        "char": "花",
+        "pinyin": "huā",
+        "meaning": "hoa"
+      },
+      {
+        "char": "茶",
+        "pinyin": "chá",
+        "meaning": "trà"
+      },
+      {
+        "char": "草",
+        "pinyin": "cǎo",
+        "meaning": "cỏ"
+      }
+    ],
+    "memory_tip": "艸 (dạng thường gặp 艹) là hai ngọn cỏ non mọc lên — luôn xuất hiện trên đầu các chữ liên quan tới thực vật.",
+    "related": [
+      75,
+      118
+    ],
+    "themes": [
+      "thuc-vat"
+    ]
+  },
+  {
+    "id": 141,
+    "radical": "虍",
+    "pinyin": "hǔ",
+    "hanviet": "Hô",
+    "meaning": "vằn vện của hổ",
+    "strokes": 6,
+    "examples": [],
+    "memory_tip": "Bộ Hô (虍) mang nghĩa 'vằn vện của hổ', gồm 6 nét. Hãy thử liên tưởng hình dáng của '虍' với ý nghĩa 'vằn vện của hổ' để khắc sâu vào trí nhớ — viết tay bộ thủ này 5 lần trong khi đọc to pinyin sẽ giúp bạn nhớ lâu hơn.",
+    "related": [],
+    "themes": [
+      "khac"
+    ]
+  },
+  {
+    "id": 142,
+    "radical": "虫",
+    "pinyin": "chóng",
+    "hanviet": "Trùng",
+    "meaning": "côn trùng, sâu bọ",
+    "strokes": 6,
+    "examples": [
+      {
+        "char": "虽",
+        "pinyin": "suī",
+        "meaning": "tuy"
+      },
+      {
+        "char": "蛋",
+        "pinyin": "dàn",
+        "meaning": "quả trứng"
+      }
+    ],
+    "memory_tip": "虫 vẽ hình con sâu với đầu và thân cong — tượng trưng côn trùng, sâu bọ, và cả loài bò sát nhỏ.",
+    "related": [
+      93,
+      94,
+      152,
+      153,
+      187,
+      195
+    ],
+    "themes": [
+      "dong-vat"
+    ]
+  },
+  {
+    "id": 143,
+    "radical": "血",
+    "pinyin": "xuè",
+    "hanviet": "Huyết",
+    "meaning": "máu",
+    "strokes": 6,
+    "examples": [],
+    "memory_tip": "Bộ Huyết (血) mang nghĩa 'máu', gồm 6 nét. Hãy thử liên tưởng hình dáng của '血' với ý nghĩa 'máu' để khắc sâu vào trí nhớ — viết tay bộ thủ này 5 lần trong khi đọc to pinyin sẽ giúp bạn nhớ lâu hơn.",
+    "related": [],
+    "themes": [
+      "khac"
+    ]
+  },
+  {
+    "id": 144,
+    "radical": "行",
+    "pinyin": "xíng",
+    "hanviet": "Hành",
+    "meaning": "đi, hàng",
+    "strokes": 6,
+    "examples": [],
+    "memory_tip": "Bộ Hành (行) mang nghĩa 'đi, hàng', gồm 6 nét. Hãy thử liên tưởng hình dáng của '行' với ý nghĩa 'đi, hàng' để khắc sâu vào trí nhớ — viết tay bộ thủ này 5 lần trong khi đọc to pinyin sẽ giúp bạn nhớ lâu hơn.",
+    "related": [
+      54,
+      60,
+      162
+    ],
+    "themes": [
+      "khac"
+    ]
+  },
+  {
+    "id": 145,
+    "radical": "衣",
+    "pinyin": "yī",
+    "hanviet": "Y",
+    "meaning": "áo, quần áo",
+    "strokes": 6,
+    "examples": [
+      {
+        "char": "被",
+        "pinyin": "bèi",
+        "meaning": "bị, chăn"
+      },
+      {
+        "char": "裙",
+        "pinyin": "qún",
+        "meaning": "váy"
+      }
+    ],
+    "memory_tip": "衣 là hình chiếc áo có cổ và hai vạt xòe ra hai bên — dạng đứng cạnh 衤 luôn liên quan đến quần áo, vải vóc.",
+    "related": [],
+    "themes": [
+      "khac"
+    ]
+  },
+  {
+    "id": 146,
+    "radical": "襾",
+    "pinyin": "yà",
+    "hanviet": "Á",
+    "meaning": "che đậy, phía tây",
+    "strokes": 6,
+    "examples": [],
+    "memory_tip": "Bộ Á (襾) mang nghĩa 'che đậy, phía tây', gồm 6 nét. Hãy thử liên tưởng hình dáng của '襾' với ý nghĩa 'che đậy, phía tây' để khắc sâu vào trí nhớ — viết tay bộ thủ này 5 lần trong khi đọc to pinyin sẽ giúp bạn nhớ lâu hơn.",
+    "related": [],
+    "themes": [
+      "khac"
+    ]
+  },
+  {
+    "id": 147,
+    "radical": "見",
+    "pinyin": "jiàn",
+    "hanviet": "Kiến",
+    "meaning": "nhìn thấy",
+    "strokes": 7,
+    "examples": [],
+    "memory_tip": "Bộ Kiến (見) mang nghĩa 'nhìn thấy', gồm 7 nét. Hãy thử liên tưởng hình dáng của '見' với ý nghĩa 'nhìn thấy' để khắc sâu vào trí nhớ — viết tay bộ thủ này 5 lần trong khi đọc to pinyin sẽ giúp bạn nhớ lâu hơn.",
+    "related": [],
+    "themes": [
+      "khac"
+    ]
+  },
+  {
+    "id": 148,
+    "radical": "角",
+    "pinyin": "jiǎo",
+    "hanviet": "Giác",
+    "meaning": "sừng, góc",
+    "strokes": 7,
+    "examples": [],
+    "memory_tip": "Bộ Giác (角) mang nghĩa 'sừng, góc', gồm 7 nét. Hãy thử liên tưởng hình dáng của '角' với ý nghĩa 'sừng, góc' để khắc sâu vào trí nhớ — viết tay bộ thủ này 5 lần trong khi đọc to pinyin sẽ giúp bạn nhớ lâu hơn.",
+    "related": [],
+    "themes": [
+      "khac"
+    ]
+  },
+  {
+    "id": 149,
+    "radical": "言",
+    "pinyin": "yán",
+    "hanviet": "Ngôn",
+    "meaning": "lời nói",
+    "strokes": 7,
+    "examples": [
+      {
+        "char": "说",
+        "pinyin": "shuō",
+        "meaning": "nói"
+      },
+      {
+        "char": "话",
+        "pinyin": "huà",
+        "meaning": "lời nói"
+      },
+      {
+        "char": "认",
+        "pinyin": "rèn",
+        "meaning": "nhận"
+      }
+    ],
+    "memory_tip": "言 (dạng giản thể 讠) vẽ hình cái miệng đang phát ra âm thanh (các nét ngang là sóng âm) — liên quan đến lời nói, ngôn ngữ.",
+    "related": [],
+    "themes": [
+      "con-nguoi",
+      "ngon-ngu-am-thanh"
+    ]
+  },
+  {
+    "id": 150,
+    "radical": "谷",
+    "pinyin": "gǔ",
+    "hanviet": "Cốc",
+    "meaning": "hang núi, thung lũng",
+    "strokes": 7,
+    "examples": [],
+    "memory_tip": "Bộ Cốc (谷) mang nghĩa 'hang núi, thung lũng', gồm 7 nét. Hãy thử liên tưởng hình dáng của '谷' với ý nghĩa 'hang núi, thung lũng' để khắc sâu vào trí nhớ — viết tay bộ thủ này 5 lần trong khi đọc to pinyin sẽ giúp bạn nhớ lâu hơn.",
+    "related": [],
+    "themes": [
+      "khac"
+    ]
+  },
+  {
+    "id": 151,
+    "radical": "豆",
+    "pinyin": "dòu",
+    "hanviet": "Đậu",
+    "meaning": "hạt đậu, đồ đựng",
+    "strokes": 7,
+    "examples": [],
+    "memory_tip": "Bộ Đậu (豆) mang nghĩa 'hạt đậu, đồ đựng', gồm 7 nét. Hãy thử liên tưởng hình dáng của '豆' với ý nghĩa 'hạt đậu, đồ đựng' để khắc sâu vào trí nhớ — viết tay bộ thủ này 5 lần trong khi đọc to pinyin sẽ giúp bạn nhớ lâu hơn.",
+    "related": [],
+    "themes": [
+      "khac"
+    ]
+  },
+  {
+    "id": 152,
+    "radical": "豕",
+    "pinyin": "shǐ",
+    "hanviet": "Thỉ",
+    "meaning": "con lợn",
+    "strokes": 7,
+    "examples": [],
+    "memory_tip": "Bộ Thỉ (豕) mang nghĩa 'con lợn', gồm 7 nét. Hãy thử liên tưởng hình dáng của '豕' với ý nghĩa 'con lợn' để khắc sâu vào trí nhớ — viết tay bộ thủ này 5 lần trong khi đọc to pinyin sẽ giúp bạn nhớ lâu hơn.",
+    "related": [
+      93,
+      94,
+      142,
+      153,
+      187,
+      195
+    ],
+    "themes": [
+      "dong-vat"
+    ]
+  },
+  {
+    "id": 153,
+    "radical": "豸",
+    "pinyin": "zhì",
+    "hanviet": "Trãi",
+    "meaning": "loài thú không chân",
+    "strokes": 7,
+    "examples": [],
+    "memory_tip": "Bộ Trãi (豸) mang nghĩa 'loài thú không chân', gồm 7 nét. Hãy thử liên tưởng hình dáng của '豸' với ý nghĩa 'loài thú không chân' để khắc sâu vào trí nhớ — viết tay bộ thủ này 5 lần trong khi đọc to pinyin sẽ giúp bạn nhớ lâu hơn.",
+    "related": [
+      93,
+      94,
+      142,
+      152,
+      187,
+      195
+    ],
+    "themes": [
+      "dong-vat"
+    ]
+  },
+  {
+    "id": 154,
+    "radical": "貝",
+    "pinyin": "bèi",
+    "hanviet": "Bối",
+    "meaning": "vỏ sò, tiền tệ",
+    "strokes": 7,
+    "examples": [
+      {
+        "char": "购",
+        "pinyin": "gòu",
+        "meaning": "mua"
+      },
+      {
+        "char": "贵",
+        "pinyin": "guì",
+        "meaning": "đắt, quý"
+      }
+    ],
+    "memory_tip": "貝 là hình con sò biển từng được dùng làm tiền cổ — vì vậy bộ này luôn gắn với tiền bạc, mua bán, của cải.",
+    "related": [],
+    "themes": [
+      "do-vat-phuong-tien"
+    ]
+  },
+  {
+    "id": 155,
+    "radical": "赤",
+    "pinyin": "chì",
+    "hanviet": "Xích",
+    "meaning": "màu đỏ",
+    "strokes": 7,
+    "examples": [],
+    "memory_tip": "Bộ Xích (赤) mang nghĩa 'màu đỏ', gồm 7 nét. Hãy thử liên tưởng hình dáng của '赤' với ý nghĩa 'màu đỏ' để khắc sâu vào trí nhớ — viết tay bộ thủ này 5 lần trong khi đọc to pinyin sẽ giúp bạn nhớ lâu hơn.",
+    "related": [],
+    "themes": [
+      "khac"
+    ]
+  },
+  {
+    "id": 156,
+    "radical": "走",
+    "pinyin": "zǒu",
+    "hanviet": "Tẩu",
+    "meaning": "chạy, đi",
+    "strokes": 7,
+    "examples": [],
+    "memory_tip": "Bộ Tẩu (走) mang nghĩa 'chạy, đi', gồm 7 nét. Hãy thử liên tưởng hình dáng của '走' với ý nghĩa 'chạy, đi' để khắc sâu vào trí nhớ — viết tay bộ thủ này 5 lần trong khi đọc to pinyin sẽ giúp bạn nhớ lâu hơn.",
+    "related": [],
+    "themes": [
+      "khac"
+    ]
+  },
+  {
+    "id": 157,
+    "radical": "足",
+    "pinyin": "zú",
+    "hanviet": "Túc",
+    "meaning": "bàn chân",
+    "strokes": 7,
+    "examples": [
+      {
+        "char": "跑",
+        "pinyin": "pǎo",
+        "meaning": "chạy"
+      },
+      {
+        "char": "路",
+        "pinyin": "lù",
+        "meaning": "con đường"
+      }
+    ],
+    "memory_tip": "Bộ Túc (足) mang nghĩa 'bàn chân', gồm 7 nét. Hãy thử liên tưởng hình dáng của '足' với ý nghĩa 'bàn chân' để khắc sâu vào trí nhớ — viết tay bộ thủ này 5 lần trong khi đọc to pinyin sẽ giúp bạn nhớ lâu hơn.",
+    "related": [],
+    "themes": [
+      "do-vat-phuong-tien"
+    ]
+  },
+  {
+    "id": 158,
+    "radical": "身",
+    "pinyin": "shēn",
+    "hanviet": "Thân",
+    "meaning": "thân thể",
+    "strokes": 7,
+    "examples": [],
+    "memory_tip": "Bộ Thân (身) mang nghĩa 'thân thể', gồm 7 nét. Hãy thử liên tưởng hình dáng của '身' với ý nghĩa 'thân thể' để khắc sâu vào trí nhớ — viết tay bộ thủ này 5 lần trong khi đọc to pinyin sẽ giúp bạn nhớ lâu hơn.",
+    "related": [
+      9,
+      10,
+      44,
+      61,
+      64,
+      74
+    ],
+    "themes": [
+      "con-nguoi"
+    ]
+  },
+  {
+    "id": 159,
+    "radical": "車",
+    "pinyin": "chē",
+    "hanviet": "Xa",
+    "meaning": "xe cộ",
+    "strokes": 7,
+    "examples": [
+      {
+        "char": "轻",
+        "pinyin": "qīng",
+        "meaning": "nhẹ"
+      },
+      {
+        "char": "较",
+        "pinyin": "jiào",
+        "meaning": "so sánh"
+      }
+    ],
+    "memory_tip": "車 (giản thể 车) là hình bánh xe nhìn từ trên xuống với trục ở giữa — gắn liền với xe cộ, phương tiện.",
+    "related": [],
+    "themes": [
+      "do-vat-phuong-tien"
+    ]
+  },
+  {
+    "id": 160,
+    "radical": "辛",
+    "pinyin": "xīn",
+    "hanviet": "Tân",
+    "meaning": "cay, vất vả",
+    "strokes": 7,
+    "examples": [],
+    "memory_tip": "Bộ Tân (辛) mang nghĩa 'cay, vất vả', gồm 7 nét. Hãy thử liên tưởng hình dáng của '辛' với ý nghĩa 'cay, vất vả' để khắc sâu vào trí nhớ — viết tay bộ thủ này 5 lần trong khi đọc to pinyin sẽ giúp bạn nhớ lâu hơn.",
+    "related": [],
+    "themes": [
+      "khac"
+    ]
+  },
+  {
+    "id": 161,
+    "radical": "辰",
+    "pinyin": "chén",
+    "hanviet": "Thần",
+    "meaning": "ngôi sao, giờ Thìn",
+    "strokes": 7,
+    "examples": [],
+    "memory_tip": "Bộ Thần (辰) mang nghĩa 'ngôi sao, giờ Thìn', gồm 7 nét. Hãy thử liên tưởng hình dáng của '辰' với ý nghĩa 'ngôi sao, giờ Thìn' để khắc sâu vào trí nhớ — viết tay bộ thủ này 5 lần trong khi đọc to pinyin sẽ giúp bạn nhớ lâu hơn.",
+    "related": [],
+    "themes": [
+      "khac"
+    ]
+  },
+  {
+    "id": 162,
+    "radical": "辵",
+    "pinyin": "chuò",
+    "hanviet": "Sước",
+    "meaning": "đi chợt dừng chợt bước",
+    "strokes": 7,
+    "examples": [
+      {
+        "char": "这",
+        "pinyin": "zhè",
+        "meaning": "này"
+      },
+      {
+        "char": "进",
+        "pinyin": "jìn",
+        "meaning": "tiến vào"
+      },
+      {
+        "char": "过",
+        "pinyin": "guò",
+        "meaning": "đi qua"
+      }
+    ],
+    "memory_tip": "Bộ Sước (辵) mang nghĩa 'đi chợt dừng chợt bước', gồm 7 nét. Hãy thử liên tưởng hình dáng của '辵' với ý nghĩa 'đi chợt dừng chợt bước' để khắc sâu vào trí nhớ — viết tay bộ thủ này 5 lần trong khi đọc to pinyin sẽ giúp bạn nhớ lâu hơn.",
+    "related": [
+      54,
+      60,
+      144
+    ],
+    "themes": [
+      "khac"
+    ]
+  },
+  {
+    "id": 163,
+    "radical": "邑",
+    "pinyin": "yì",
+    "hanviet": "Ấp",
+    "meaning": "làng xóm, thành ấp",
+    "strokes": 7,
+    "examples": [],
+    "memory_tip": "Bộ Ấp (邑) mang nghĩa 'làng xóm, thành ấp', gồm 7 nét. Hãy thử liên tưởng hình dáng của '邑' với ý nghĩa 'làng xóm, thành ấp' để khắc sâu vào trí nhớ — viết tay bộ thủ này 5 lần trong khi đọc to pinyin sẽ giúp bạn nhớ lâu hơn.",
+    "related": [],
+    "themes": [
+      "do-vat-phuong-tien"
+    ]
+  },
+  {
+    "id": 164,
+    "radical": "酉",
+    "pinyin": "yǒu",
+    "hanviet": "Dậu",
+    "meaning": "rượu, chi Dậu",
+    "strokes": 7,
+    "examples": [],
+    "memory_tip": "Bộ Dậu (酉) mang nghĩa 'rượu, chi Dậu', gồm 7 nét. Hãy thử liên tưởng hình dáng của '酉' với ý nghĩa 'rượu, chi Dậu' để khắc sâu vào trí nhớ — viết tay bộ thủ này 5 lần trong khi đọc to pinyin sẽ giúp bạn nhớ lâu hơn.",
+    "related": [],
+    "themes": [
+      "khac"
+    ]
+  },
+  {
+    "id": 165,
+    "radical": "釆",
+    "pinyin": "biàn",
+    "hanviet": "Biện",
+    "meaning": "phân biệt",
+    "strokes": 7,
+    "examples": [],
+    "memory_tip": "Bộ Biện (釆) mang nghĩa 'phân biệt', gồm 7 nét. Hãy thử liên tưởng hình dáng của '釆' với ý nghĩa 'phân biệt' để khắc sâu vào trí nhớ — viết tay bộ thủ này 5 lần trong khi đọc to pinyin sẽ giúp bạn nhớ lâu hơn.",
+    "related": [],
+    "themes": [
+      "khac"
+    ]
+  },
+  {
+    "id": 166,
+    "radical": "里",
+    "pinyin": "lǐ",
+    "hanviet": "Lý",
+    "meaning": "dặm, làng",
+    "strokes": 7,
+    "examples": [],
+    "memory_tip": "Bộ Lý (里) mang nghĩa 'dặm, làng', gồm 7 nét. Hãy thử liên tưởng hình dáng của '里' với ý nghĩa 'dặm, làng' để khắc sâu vào trí nhớ — viết tay bộ thủ này 5 lần trong khi đọc to pinyin sẽ giúp bạn nhớ lâu hơn.",
+    "related": [],
+    "themes": [
+      "khac"
+    ]
+  },
+  {
+    "id": 167,
+    "radical": "金",
+    "pinyin": "jīn",
+    "hanviet": "Kim",
+    "meaning": "vàng, kim loại",
+    "strokes": 8,
+    "examples": [
+      {
+        "char": "钱",
+        "pinyin": "qián",
+        "meaning": "tiền"
+      },
+      {
+        "char": "铁",
+        "pinyin": "tiě",
+        "meaning": "sắt"
+      },
+      {
+        "char": "银",
+        "pinyin": "yín",
+        "meaning": "bạc"
+      }
+    ],
+    "memory_tip": "金 là hình cái lò nung có các hạt kim loại lấp lánh bên trong — biểu thị vàng và các kim loại quý.",
+    "related": [],
+    "themes": [
+      "thien-nhien"
+    ]
+  },
+  {
+    "id": 168,
+    "radical": "長",
+    "pinyin": "cháng",
+    "hanviet": "Trường",
+    "meaning": "dài, lớn",
+    "strokes": 8,
+    "examples": [],
+    "memory_tip": "Bộ Trường (長) mang nghĩa 'dài, lớn', gồm 8 nét. Hãy thử liên tưởng hình dáng của '長' với ý nghĩa 'dài, lớn' để khắc sâu vào trí nhớ — viết tay bộ thủ này 5 lần trong khi đọc to pinyin sẽ giúp bạn nhớ lâu hơn.",
+    "related": [],
+    "themes": [
+      "khac"
+    ]
+  },
+  {
+    "id": 169,
+    "radical": "門",
+    "pinyin": "mén",
+    "hanviet": "Môn",
+    "meaning": "cánh cửa lớn, cổng",
+    "strokes": 8,
+    "examples": [
+      {
+        "char": "问",
+        "pinyin": "wèn",
+        "meaning": "hỏi"
+      },
+      {
+        "char": "间",
+        "pinyin": "jiān",
+        "meaning": "khoảng, gian"
+      }
+    ],
+    "memory_tip": "門 (giản thể 门) vẽ hai cánh cửa đối xứng — mọi chữ có bộ này đều liên quan đến cửa, lối ra vào.",
+    "related": [],
+    "themes": [
+      "do-vat-phuong-tien"
+    ]
+  },
+  {
+    "id": 170,
+    "radical": "阜",
+    "pinyin": "fù",
+    "hanviet": "Phụ",
+    "meaning": "gò đất, đồi",
+    "strokes": 8,
+    "examples": [
+      {
+        "char": "阳",
+        "pinyin": "yáng",
+        "meaning": "mặt trời, dương"
+      },
+      {
+        "char": "院",
+        "pinyin": "yuàn",
+        "meaning": "viện"
+      }
+    ],
+    "memory_tip": "Bộ Phụ (阜) mang nghĩa 'gò đất, đồi', gồm 8 nét. Hãy thử liên tưởng hình dáng của '阜' với ý nghĩa 'gò đất, đồi' để khắc sâu vào trí nhớ — viết tay bộ thủ này 5 lần trong khi đọc to pinyin sẽ giúp bạn nhớ lâu hơn.",
+    "related": [],
+    "themes": [
+      "khac"
+    ]
+  },
+  {
+    "id": 171,
+    "radical": "隶",
+    "pinyin": "lì",
+    "hanviet": "Đãi",
+    "meaning": "kịp, bắt được",
+    "strokes": 8,
+    "examples": [],
+    "memory_tip": "Bộ Đãi (隶) mang nghĩa 'kịp, bắt được', gồm 8 nét. Hãy thử liên tưởng hình dáng của '隶' với ý nghĩa 'kịp, bắt được' để khắc sâu vào trí nhớ — viết tay bộ thủ này 5 lần trong khi đọc to pinyin sẽ giúp bạn nhớ lâu hơn.",
+    "related": [],
+    "themes": [
+      "khac"
+    ]
+  },
+  {
+    "id": 172,
+    "radical": "隹",
+    "pinyin": "zhuī",
+    "hanviet": "Chuy",
+    "meaning": "chim đuôi ngắn",
+    "strokes": 8,
+    "examples": [],
+    "memory_tip": "Bộ Chuy (隹) mang nghĩa 'chim đuôi ngắn', gồm 8 nét. Hãy thử liên tưởng hình dáng của '隹' với ý nghĩa 'chim đuôi ngắn' để khắc sâu vào trí nhớ — viết tay bộ thủ này 5 lần trong khi đọc to pinyin sẽ giúp bạn nhớ lâu hơn.",
+    "related": [],
+    "themes": [
+      "khac"
+    ]
+  },
+  {
+    "id": 173,
+    "radical": "雨",
+    "pinyin": "yǔ",
+    "hanviet": "Vũ",
+    "meaning": "mưa",
+    "strokes": 8,
+    "examples": [
+      {
+        "char": "雪",
+        "pinyin": "xuě",
+        "meaning": "tuyết"
+      },
+      {
+        "char": "雷",
+        "pinyin": "léi",
+        "meaning": "sấm"
+      }
+    ],
+    "memory_tip": "雨 là hình mái nhà với những giọt nước rơi xuống bên dưới — luôn liên quan tới hiện tượng thời tiết.",
+    "related": [],
+    "themes": [
+      "thien-nhien"
+    ]
+  },
+  {
+    "id": 174,
+    "radical": "靑",
+    "pinyin": "qīng",
+    "hanviet": "Thanh",
+    "meaning": "màu xanh biếc",
+    "strokes": 8,
+    "examples": [],
+    "memory_tip": "Bộ Thanh (靑) mang nghĩa 'màu xanh biếc', gồm 8 nét. Hãy thử liên tưởng hình dáng của '靑' với ý nghĩa 'màu xanh biếc' để khắc sâu vào trí nhớ — viết tay bộ thủ này 5 lần trong khi đọc to pinyin sẽ giúp bạn nhớ lâu hơn.",
+    "related": [],
+    "themes": [
+      "khac"
+    ]
+  },
+  {
+    "id": 175,
+    "radical": "非",
+    "pinyin": "fēi",
+    "hanviet": "Phi",
+    "meaning": "sai trái, không phải",
+    "strokes": 8,
+    "examples": [],
+    "memory_tip": "Bộ Phi (非) mang nghĩa 'sai trái, không phải', gồm 8 nét. Hãy thử liên tưởng hình dáng của '非' với ý nghĩa 'sai trái, không phải' để khắc sâu vào trí nhớ — viết tay bộ thủ này 5 lần trong khi đọc to pinyin sẽ giúp bạn nhớ lâu hơn.",
+    "related": [],
+    "themes": [
+      "khac"
+    ]
+  },
+  {
+    "id": 176,
+    "radical": "面",
+    "pinyin": "miàn",
+    "hanviet": "Diện",
+    "meaning": "mặt",
+    "strokes": 9,
+    "examples": [],
+    "memory_tip": "Bộ Diện (面) mang nghĩa 'mặt', gồm 9 nét. Hãy thử liên tưởng hình dáng của '面' với ý nghĩa 'mặt' để khắc sâu vào trí nhớ — viết tay bộ thủ này 5 lần trong khi đọc to pinyin sẽ giúp bạn nhớ lâu hơn.",
+    "related": [],
+    "themes": [
+      "khac"
+    ]
+  },
+  {
+    "id": 177,
+    "radical": "革",
+    "pinyin": "gé",
+    "hanviet": "Cách",
+    "meaning": "da thuộc, cải cách",
+    "strokes": 9,
+    "examples": [],
+    "memory_tip": "Bộ Cách (革) mang nghĩa 'da thuộc, cải cách', gồm 9 nét. Hãy thử liên tưởng hình dáng của '革' với ý nghĩa 'da thuộc, cải cách' để khắc sâu vào trí nhớ — viết tay bộ thủ này 5 lần trong khi đọc to pinyin sẽ giúp bạn nhớ lâu hơn.",
+    "related": [],
+    "themes": [
+      "khac"
+    ]
+  },
+  {
+    "id": 178,
+    "radical": "韋",
+    "pinyin": "wéi",
+    "hanviet": "Vi",
+    "meaning": "da thuộc mềm",
+    "strokes": 9,
+    "examples": [],
+    "memory_tip": "Bộ Vi (韋) mang nghĩa 'da thuộc mềm', gồm 9 nét. Hãy thử liên tưởng hình dáng của '韋' với ý nghĩa 'da thuộc mềm' để khắc sâu vào trí nhớ — viết tay bộ thủ này 5 lần trong khi đọc to pinyin sẽ giúp bạn nhớ lâu hơn.",
+    "related": [],
+    "themes": [
+      "khac"
+    ]
+  },
+  {
+    "id": 179,
+    "radical": "韭",
+    "pinyin": "jiǔ",
+    "hanviet": "Cửu",
+    "meaning": "rau hẹ",
+    "strokes": 9,
+    "examples": [],
+    "memory_tip": "Bộ Cửu (韭) mang nghĩa 'rau hẹ', gồm 9 nét. Hãy thử liên tưởng hình dáng của '韭' với ý nghĩa 'rau hẹ' để khắc sâu vào trí nhớ — viết tay bộ thủ này 5 lần trong khi đọc to pinyin sẽ giúp bạn nhớ lâu hơn.",
+    "related": [],
+    "themes": [
+      "khac"
+    ]
+  },
+  {
+    "id": 180,
+    "radical": "音",
+    "pinyin": "yīn",
+    "hanviet": "Âm",
+    "meaning": "âm thanh",
+    "strokes": 9,
+    "examples": [],
+    "memory_tip": "Bộ Âm (音) mang nghĩa 'âm thanh', gồm 9 nét. Hãy thử liên tưởng hình dáng của '音' với ý nghĩa 'âm thanh' để khắc sâu vào trí nhớ — viết tay bộ thủ này 5 lần trong khi đọc to pinyin sẽ giúp bạn nhớ lâu hơn.",
+    "related": [],
+    "themes": [
+      "ngon-ngu-am-thanh"
+    ]
+  },
+  {
+    "id": 181,
+    "radical": "頁",
+    "pinyin": "yè",
+    "hanviet": "Hiệt",
+    "meaning": "cái đầu, trang giấy",
+    "strokes": 9,
+    "examples": [
+      {
+        "char": "题",
+        "pinyin": "tí",
+        "meaning": "đề bài"
+      },
+      {
+        "char": "顺",
+        "pinyin": "shùn",
+        "meaning": "thuận"
+      }
+    ],
+    "memory_tip": "Bộ Hiệt (頁) mang nghĩa 'cái đầu, trang giấy', gồm 9 nét. Hãy thử liên tưởng hình dáng của '頁' với ý nghĩa 'cái đầu, trang giấy' để khắc sâu vào trí nhớ — viết tay bộ thủ này 5 lần trong khi đọc to pinyin sẽ giúp bạn nhớ lâu hơn.",
+    "related": [
+      9,
+      10,
+      44,
+      61,
+      64,
+      74
+    ],
+    "themes": [
+      "con-nguoi",
+      "ngon-ngu-am-thanh"
+    ]
+  },
+  {
+    "id": 182,
+    "radical": "風",
+    "pinyin": "fēng",
+    "hanviet": "Phong",
+    "meaning": "gió",
+    "strokes": 9,
+    "examples": [],
+    "memory_tip": "Bộ Phong (風) mang nghĩa 'gió', gồm 9 nét. Hãy thử liên tưởng hình dáng của '風' với ý nghĩa 'gió' để khắc sâu vào trí nhớ — viết tay bộ thủ này 5 lần trong khi đọc to pinyin sẽ giúp bạn nhớ lâu hơn.",
+    "related": [],
+    "themes": [
+      "khac"
+    ]
+  },
+  {
+    "id": 183,
+    "radical": "飛",
+    "pinyin": "fēi",
+    "hanviet": "Phi",
+    "meaning": "bay",
+    "strokes": 9,
+    "examples": [],
+    "memory_tip": "Bộ Phi (飛) mang nghĩa 'bay', gồm 9 nét. Hãy thử liên tưởng hình dáng của '飛' với ý nghĩa 'bay' để khắc sâu vào trí nhớ — viết tay bộ thủ này 5 lần trong khi đọc to pinyin sẽ giúp bạn nhớ lâu hơn.",
+    "related": [],
+    "themes": [
+      "khac"
+    ]
+  },
+  {
+    "id": 184,
+    "radical": "食",
+    "pinyin": "shí",
+    "hanviet": "Thực",
+    "meaning": "ăn, thức ăn",
+    "strokes": 9,
+    "examples": [
+      {
+        "char": "饭",
+        "pinyin": "fàn",
+        "meaning": "cơm"
+      },
+      {
+        "char": "饿",
+        "pinyin": "è",
+        "meaning": "đói"
+      }
+    ],
+    "memory_tip": "食 (giản thể 饣) là hình cái bát cơm có nắp đậy bốc hơi nghi ngút — liên quan tới ăn uống, thức ăn.",
+    "related": [],
+    "themes": [
+      "khac"
+    ]
+  },
+  {
+    "id": 185,
+    "radical": "首",
+    "pinyin": "shǒu",
+    "hanviet": "Thủ",
+    "meaning": "cái đầu, đứng đầu",
+    "strokes": 9,
+    "examples": [],
+    "memory_tip": "Bộ Thủ (首) mang nghĩa 'cái đầu, đứng đầu', gồm 9 nét. Hãy thử liên tưởng hình dáng của '首' với ý nghĩa 'cái đầu, đứng đầu' để khắc sâu vào trí nhớ — viết tay bộ thủ này 5 lần trong khi đọc to pinyin sẽ giúp bạn nhớ lâu hơn.",
+    "related": [
+      9,
+      10,
+      44,
+      61,
+      64,
+      74
+    ],
+    "themes": [
+      "con-nguoi"
+    ]
+  },
+  {
+    "id": 186,
+    "radical": "香",
+    "pinyin": "xiāng",
+    "hanviet": "Hương",
+    "meaning": "thơm",
+    "strokes": 9,
+    "examples": [],
+    "memory_tip": "Bộ Hương (香) mang nghĩa 'thơm', gồm 9 nét. Hãy thử liên tưởng hình dáng của '香' với ý nghĩa 'thơm' để khắc sâu vào trí nhớ — viết tay bộ thủ này 5 lần trong khi đọc to pinyin sẽ giúp bạn nhớ lâu hơn.",
+    "related": [],
+    "themes": [
+      "khac"
+    ]
+  },
+  {
+    "id": 187,
+    "radical": "馬",
+    "pinyin": "mǎ",
+    "hanviet": "Mã",
+    "meaning": "con ngựa",
+    "strokes": 10,
+    "examples": [
+      {
+        "char": "骑",
+        "pinyin": "qí",
+        "meaning": "cưỡi"
+      },
+      {
+        "char": "驾",
+        "pinyin": "jià",
+        "meaning": "lái xe"
+      }
+    ],
+    "memory_tip": "馬 (giản thể 马) vẽ lại hình con ngựa với bờm dài và bốn chân — dễ nhận ra qua các nét ngang tượng trưng bờm ngựa.",
+    "related": [
+      93,
+      94,
+      142,
+      152,
+      153,
+      195
+    ],
+    "themes": [
+      "dong-vat",
+      "do-vat-phuong-tien"
+    ]
+  },
+  {
+    "id": 188,
+    "radical": "骨",
+    "pinyin": "gǔ",
+    "hanviet": "Cốt",
+    "meaning": "xương",
+    "strokes": 10,
+    "examples": [],
+    "memory_tip": "Bộ Cốt (骨) mang nghĩa 'xương', gồm 10 nét. Hãy thử liên tưởng hình dáng của '骨' với ý nghĩa 'xương' để khắc sâu vào trí nhớ — viết tay bộ thủ này 5 lần trong khi đọc to pinyin sẽ giúp bạn nhớ lâu hơn.",
+    "related": [],
+    "themes": [
+      "khac"
+    ]
+  },
+  {
+    "id": 189,
+    "radical": "高",
+    "pinyin": "gāo",
+    "hanviet": "Cao",
+    "meaning": "cao",
+    "strokes": 10,
+    "examples": [],
+    "memory_tip": "Bộ Cao (高) mang nghĩa 'cao', gồm 10 nét. Hãy thử liên tưởng hình dáng của '高' với ý nghĩa 'cao' để khắc sâu vào trí nhớ — viết tay bộ thủ này 5 lần trong khi đọc to pinyin sẽ giúp bạn nhớ lâu hơn.",
+    "related": [],
+    "themes": [
+      "khac"
+    ]
+  },
+  {
+    "id": 190,
+    "radical": "髟",
+    "pinyin": "biāo",
+    "hanviet": "Bưu",
+    "meaning": "tóc dài rủ xuống",
+    "strokes": 10,
+    "examples": [],
+    "memory_tip": "Bộ Bưu (髟) mang nghĩa 'tóc dài rủ xuống', gồm 10 nét. Hãy thử liên tưởng hình dáng của '髟' với ý nghĩa 'tóc dài rủ xuống' để khắc sâu vào trí nhớ — viết tay bộ thủ này 5 lần trong khi đọc to pinyin sẽ giúp bạn nhớ lâu hơn.",
+    "related": [],
+    "themes": [
+      "khac"
+    ]
+  },
+  {
+    "id": 191,
+    "radical": "鬥",
+    "pinyin": "dòu",
+    "hanviet": "Đấu",
+    "meaning": "đánh nhau, chiến đấu",
+    "strokes": 10,
+    "examples": [],
+    "memory_tip": "Bộ Đấu (鬥) mang nghĩa 'đánh nhau, chiến đấu', gồm 10 nét. Hãy thử liên tưởng hình dáng của '鬥' với ý nghĩa 'đánh nhau, chiến đấu' để khắc sâu vào trí nhớ — viết tay bộ thủ này 5 lần trong khi đọc to pinyin sẽ giúp bạn nhớ lâu hơn.",
+    "related": [],
+    "themes": [
+      "do-vat-phuong-tien"
+    ]
+  },
+  {
+    "id": 192,
+    "radical": "鬯",
+    "pinyin": "chàng",
+    "hanviet": "Sưởng",
+    "meaning": "rượu tế lễ",
+    "strokes": 10,
+    "examples": [],
+    "memory_tip": "Bộ Sưởng (鬯) mang nghĩa 'rượu tế lễ', gồm 10 nét. Hãy thử liên tưởng hình dáng của '鬯' với ý nghĩa 'rượu tế lễ' để khắc sâu vào trí nhớ — viết tay bộ thủ này 5 lần trong khi đọc to pinyin sẽ giúp bạn nhớ lâu hơn.",
+    "related": [],
+    "themes": [
+      "khac"
+    ]
+  },
+  {
+    "id": 193,
+    "radical": "鬲",
+    "pinyin": "lì",
+    "hanviet": "Cách",
+    "meaning": "cái vạc ba chân",
+    "strokes": 10,
+    "examples": [],
+    "memory_tip": "Bộ Cách (鬲) mang nghĩa 'cái vạc ba chân', gồm 10 nét. Hãy thử liên tưởng hình dáng của '鬲' với ý nghĩa 'cái vạc ba chân' để khắc sâu vào trí nhớ — viết tay bộ thủ này 5 lần trong khi đọc to pinyin sẽ giúp bạn nhớ lâu hơn.",
+    "related": [],
+    "themes": [
+      "khac"
+    ]
+  },
+  {
+    "id": 194,
+    "radical": "鬼",
+    "pinyin": "guǐ",
+    "hanviet": "Quỷ",
+    "meaning": "ma quỷ",
+    "strokes": 10,
+    "examples": [],
+    "memory_tip": "Bộ Quỷ (鬼) mang nghĩa 'ma quỷ', gồm 10 nét. Hãy thử liên tưởng hình dáng của '鬼' với ý nghĩa 'ma quỷ' để khắc sâu vào trí nhớ — viết tay bộ thủ này 5 lần trong khi đọc to pinyin sẽ giúp bạn nhớ lâu hơn.",
+    "related": [],
+    "themes": [
+      "khac"
+    ]
+  },
+  {
+    "id": 195,
+    "radical": "魚",
+    "pinyin": "yú",
+    "hanviet": "Ngư",
+    "meaning": "cá",
+    "strokes": 11,
+    "examples": [
+      {
+        "char": "鲜",
+        "pinyin": "xiān",
+        "meaning": "tươi"
+      }
+    ],
+    "memory_tip": "Bộ Ngư (魚) mang nghĩa 'cá', gồm 11 nét. Hãy thử liên tưởng hình dáng của '魚' với ý nghĩa 'cá' để khắc sâu vào trí nhớ — viết tay bộ thủ này 5 lần trong khi đọc to pinyin sẽ giúp bạn nhớ lâu hơn.",
+    "related": [
+      93,
+      94,
+      142,
+      152,
+      153,
+      187
+    ],
+    "themes": [
+      "dong-vat"
+    ]
+  },
+  {
+    "id": 196,
+    "radical": "鳥",
+    "pinyin": "niǎo",
+    "hanviet": "Điểu",
+    "meaning": "chim",
+    "strokes": 11,
+    "examples": [
+      {
+        "char": "鸡",
+        "pinyin": "jī",
+        "meaning": "con gà"
+      },
+      {
+        "char": "鸭",
+        "pinyin": "yā",
+        "meaning": "con vịt"
+      }
+    ],
+    "memory_tip": "鳥 (giản thể 鸟) là hình con chim với đầu, cánh và đuôi xòe — khác với 隹 (chuy) là chim đuôi ngắn.",
+    "related": [
+      93,
+      94,
+      142,
+      152,
+      153,
+      187
+    ],
+    "themes": [
+      "dong-vat"
+    ]
+  },
+  {
+    "id": 197,
+    "radical": "鹵",
+    "pinyin": "lǔ",
+    "hanviet": "Lỗ",
+    "meaning": "đất mặn, muối diêm",
+    "strokes": 11,
+    "examples": [],
+    "memory_tip": "Bộ Lỗ (鹵) mang nghĩa 'đất mặn, muối diêm', gồm 11 nét. Hãy thử liên tưởng hình dáng của '鹵' với ý nghĩa 'đất mặn, muối diêm' để khắc sâu vào trí nhớ — viết tay bộ thủ này 5 lần trong khi đọc to pinyin sẽ giúp bạn nhớ lâu hơn.",
+    "related": [],
+    "themes": [
+      "khac"
+    ]
+  },
+  {
+    "id": 198,
+    "radical": "鹿",
+    "pinyin": "lù",
+    "hanviet": "Lộc",
+    "meaning": "con hươu, nai",
+    "strokes": 11,
+    "examples": [],
+    "memory_tip": "Bộ Lộc (鹿) mang nghĩa 'con hươu, nai', gồm 11 nét. Hãy thử liên tưởng hình dáng của '鹿' với ý nghĩa 'con hươu, nai' để khắc sâu vào trí nhớ — viết tay bộ thủ này 5 lần trong khi đọc to pinyin sẽ giúp bạn nhớ lâu hơn.",
+    "related": [],
+    "themes": [
+      "dong-vat"
+    ]
+  },
+  {
+    "id": 199,
+    "radical": "麥",
+    "pinyin": "mài",
+    "hanviet": "Mạch",
+    "meaning": "lúa mạch",
+    "strokes": 11,
+    "examples": [],
+    "memory_tip": "Bộ Mạch (麥) mang nghĩa 'lúa mạch', gồm 11 nét. Hãy thử liên tưởng hình dáng của '麥' với ý nghĩa 'lúa mạch' để khắc sâu vào trí nhớ — viết tay bộ thủ này 5 lần trong khi đọc to pinyin sẽ giúp bạn nhớ lâu hơn.",
+    "related": [],
+    "themes": [
+      "khac"
+    ]
+  },
+  {
+    "id": 200,
+    "radical": "麻",
+    "pinyin": "má",
+    "hanviet": "Ma",
+    "meaning": "cây gai, vải gai",
+    "strokes": 11,
+    "examples": [],
+    "memory_tip": "Bộ Ma (麻) mang nghĩa 'cây gai, vải gai', gồm 11 nét. Hãy thử liên tưởng hình dáng của '麻' với ý nghĩa 'cây gai, vải gai' để khắc sâu vào trí nhớ — viết tay bộ thủ này 5 lần trong khi đọc to pinyin sẽ giúp bạn nhớ lâu hơn.",
+    "related": [],
+    "themes": [
+      "khac"
+    ]
+  },
+  {
+    "id": 201,
+    "radical": "黃",
+    "pinyin": "huáng",
+    "hanviet": "Hoàng",
+    "meaning": "màu vàng",
+    "strokes": 12,
+    "examples": [],
+    "memory_tip": "Bộ Hoàng (黃) mang nghĩa 'màu vàng', gồm 12 nét. Hãy thử liên tưởng hình dáng của '黃' với ý nghĩa 'màu vàng' để khắc sâu vào trí nhớ — viết tay bộ thủ này 5 lần trong khi đọc to pinyin sẽ giúp bạn nhớ lâu hơn.",
+    "related": [],
+    "themes": [
+      "khac"
+    ]
+  },
+  {
+    "id": 202,
+    "radical": "黍",
+    "pinyin": "shǔ",
+    "hanviet": "Thử",
+    "meaning": "cây kê",
+    "strokes": 12,
+    "examples": [],
+    "memory_tip": "Bộ Thử (黍) mang nghĩa 'cây kê', gồm 12 nét. Hãy thử liên tưởng hình dáng của '黍' với ý nghĩa 'cây kê' để khắc sâu vào trí nhớ — viết tay bộ thủ này 5 lần trong khi đọc to pinyin sẽ giúp bạn nhớ lâu hơn.",
+    "related": [],
+    "themes": [
+      "khac"
+    ]
+  },
+  {
+    "id": 203,
+    "radical": "黑",
+    "pinyin": "hēi",
+    "hanviet": "Hắc",
+    "meaning": "màu đen",
+    "strokes": 12,
+    "examples": [],
+    "memory_tip": "Bộ Hắc (黑) mang nghĩa 'màu đen', gồm 12 nét. Hãy thử liên tưởng hình dáng của '黑' với ý nghĩa 'màu đen' để khắc sâu vào trí nhớ — viết tay bộ thủ này 5 lần trong khi đọc to pinyin sẽ giúp bạn nhớ lâu hơn.",
+    "related": [],
+    "themes": [
+      "khac"
+    ]
+  },
+  {
+    "id": 204,
+    "radical": "黹",
+    "pinyin": "zhǐ",
+    "hanviet": "Chỉ",
+    "meaning": "thêu thùa, may vá",
+    "strokes": 12,
+    "examples": [],
+    "memory_tip": "Bộ Chỉ (黹) mang nghĩa 'thêu thùa, may vá', gồm 12 nét. Hãy thử liên tưởng hình dáng của '黹' với ý nghĩa 'thêu thùa, may vá' để khắc sâu vào trí nhớ — viết tay bộ thủ này 5 lần trong khi đọc to pinyin sẽ giúp bạn nhớ lâu hơn.",
+    "related": [],
+    "themes": [
+      "khac"
+    ]
+  },
+  {
+    "id": 205,
+    "radical": "黽",
+    "pinyin": "mǐn",
+    "hanviet": "Mãnh",
+    "meaning": "con ếch nhái",
+    "strokes": 13,
+    "examples": [],
+    "memory_tip": "Bộ Mãnh (黽) mang nghĩa 'con ếch nhái', gồm 13 nét. Hãy thử liên tưởng hình dáng của '黽' với ý nghĩa 'con ếch nhái' để khắc sâu vào trí nhớ — viết tay bộ thủ này 5 lần trong khi đọc to pinyin sẽ giúp bạn nhớ lâu hơn.",
+    "related": [
+      93,
+      94,
+      142,
+      152,
+      153,
+      187
+    ],
+    "themes": [
+      "dong-vat"
+    ]
+  },
+  {
+    "id": 206,
+    "radical": "鼎",
+    "pinyin": "dǐng",
+    "hanviet": "Đỉnh",
+    "meaning": "cái đỉnh (vạc ba chân)",
+    "strokes": 13,
+    "examples": [],
+    "memory_tip": "Bộ Đỉnh (鼎) mang nghĩa 'cái đỉnh (vạc ba chân)', gồm 13 nét. Hãy thử liên tưởng hình dáng của '鼎' với ý nghĩa 'cái đỉnh (vạc ba chân)' để khắc sâu vào trí nhớ — viết tay bộ thủ này 5 lần trong khi đọc to pinyin sẽ giúp bạn nhớ lâu hơn.",
+    "related": [],
+    "themes": [
+      "khac"
+    ]
+  },
+  {
+    "id": 207,
+    "radical": "鼓",
+    "pinyin": "gǔ",
+    "hanviet": "Cổ",
+    "meaning": "cái trống",
+    "strokes": 13,
+    "examples": [],
+    "memory_tip": "Bộ Cổ (鼓) mang nghĩa 'cái trống', gồm 13 nét. Hãy thử liên tưởng hình dáng của '鼓' với ý nghĩa 'cái trống' để khắc sâu vào trí nhớ — viết tay bộ thủ này 5 lần trong khi đọc to pinyin sẽ giúp bạn nhớ lâu hơn.",
+    "related": [],
+    "themes": [
+      "khac"
+    ]
+  },
+  {
+    "id": 208,
+    "radical": "鼠",
+    "pinyin": "shǔ",
+    "hanviet": "Thử",
+    "meaning": "con chuột",
+    "strokes": 13,
+    "examples": [],
+    "memory_tip": "Bộ Thử (鼠) mang nghĩa 'con chuột', gồm 13 nét. Hãy thử liên tưởng hình dáng của '鼠' với ý nghĩa 'con chuột' để khắc sâu vào trí nhớ — viết tay bộ thủ này 5 lần trong khi đọc to pinyin sẽ giúp bạn nhớ lâu hơn.",
+    "related": [],
+    "themes": [
+      "khac"
+    ]
+  },
+  {
+    "id": 209,
+    "radical": "鼻",
+    "pinyin": "bí",
+    "hanviet": "Tị",
+    "meaning": "cái mũi",
+    "strokes": 14,
+    "examples": [],
+    "memory_tip": "Bộ Tị (鼻) mang nghĩa 'cái mũi', gồm 14 nét. Hãy thử liên tưởng hình dáng của '鼻' với ý nghĩa 'cái mũi' để khắc sâu vào trí nhớ — viết tay bộ thủ này 5 lần trong khi đọc to pinyin sẽ giúp bạn nhớ lâu hơn.",
+    "related": [],
+    "themes": [
+      "khac"
+    ]
+  },
+  {
+    "id": 210,
+    "radical": "齊",
+    "pinyin": "qí",
+    "hanviet": "Tề",
+    "meaning": "ngay ngắn, đều nhau",
+    "strokes": 14,
+    "examples": [],
+    "memory_tip": "Bộ Tề (齊) mang nghĩa 'ngay ngắn, đều nhau', gồm 14 nét. Hãy thử liên tưởng hình dáng của '齊' với ý nghĩa 'ngay ngắn, đều nhau' để khắc sâu vào trí nhớ — viết tay bộ thủ này 5 lần trong khi đọc to pinyin sẽ giúp bạn nhớ lâu hơn.",
+    "related": [],
+    "themes": [
+      "khac"
+    ]
+  },
+  {
+    "id": 211,
+    "radical": "齒",
+    "pinyin": "chǐ",
+    "hanviet": "Xỉ",
+    "meaning": "răng",
+    "strokes": 15,
+    "examples": [],
+    "memory_tip": "Bộ Xỉ (齒) mang nghĩa 'răng', gồm 15 nét. Hãy thử liên tưởng hình dáng của '齒' với ý nghĩa 'răng' để khắc sâu vào trí nhớ — viết tay bộ thủ này 5 lần trong khi đọc to pinyin sẽ giúp bạn nhớ lâu hơn.",
+    "related": [],
+    "themes": [
+      "khac"
+    ]
+  },
+  {
+    "id": 212,
+    "radical": "龍",
+    "pinyin": "lóng",
+    "hanviet": "Long",
+    "meaning": "con rồng",
+    "strokes": 16,
+    "examples": [],
+    "memory_tip": "Bộ Long (龍) mang nghĩa 'con rồng', gồm 16 nét. Hãy thử liên tưởng hình dáng của '龍' với ý nghĩa 'con rồng' để khắc sâu vào trí nhớ — viết tay bộ thủ này 5 lần trong khi đọc to pinyin sẽ giúp bạn nhớ lâu hơn.",
+    "related": [],
+    "themes": [
+      "khac"
+    ]
+  },
+  {
+    "id": 213,
+    "radical": "龜",
+    "pinyin": "guī",
+    "hanviet": "Quy",
+    "meaning": "con rùa",
+    "strokes": 16,
+    "examples": [],
+    "memory_tip": "Bộ Quy (龜) mang nghĩa 'con rùa', gồm 16 nét. Hãy thử liên tưởng hình dáng của '龜' với ý nghĩa 'con rùa' để khắc sâu vào trí nhớ — viết tay bộ thủ này 5 lần trong khi đọc to pinyin sẽ giúp bạn nhớ lâu hơn.",
+    "related": [],
+    "themes": [
+      "khac"
+    ]
+  },
+  {
+    "id": 214,
+    "radical": "龠",
+    "pinyin": "yuè",
+    "hanviet": "Dược",
+    "meaning": "ống sáo, nhạc cụ",
+    "strokes": 17,
+    "examples": [],
+    "memory_tip": "Bộ Dược (龠) mang nghĩa 'ống sáo, nhạc cụ', gồm 17 nét. Hãy thử liên tưởng hình dáng của '龠' với ý nghĩa 'ống sáo, nhạc cụ' để khắc sâu vào trí nhớ — viết tay bộ thủ này 5 lần trong khi đọc to pinyin sẽ giúp bạn nhớ lâu hơn.",
+    "related": [],
+    "themes": [
+      "khac"
+    ]
+  }
+]

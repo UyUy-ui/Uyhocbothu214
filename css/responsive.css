@@ -1,0 +1,43 @@
+/* ==========================================================================
+   RESPONSIVE.CSS — Điều chỉnh bố cục theo kích thước màn hình
+   Breakpoints: <560 điện thoại nhỏ · <900 điện thoại/tablet dọc · <1200 tablet
+   ========================================================================== */
+
+/* ---------- Tablet ngang & nhỏ hơn desktop ---------- */
+@media (max-width: 1199px) {
+  .home-stats { grid-template-columns: repeat(2, 1fr); }
+  .feature-grid { grid-template-columns: repeat(2, 1fr); }
+}
+
+/* ---------- Tablet dọc / điện thoại lớn ---------- */
+@media (max-width: 899px) {
+  .container { padding: 0 var(--sp-4); }
+  .main-nav { display: none; }
+  .hero { padding: var(--sp-6) var(--sp-4); }
+  .hero h1 { font-size: var(--fs-2xl); }
+  .hero::before { font-size: 180px; }
+  .progress-overview { grid-template-columns: 1fr; }
+  #app-main { padding-top: var(--sp-4); }
+}
+
+/* ---------- Điện thoại ---------- */
+@media (max-width: 560px) {
+  .home-stats { grid-template-columns: repeat(2, 1fr); gap: var(--sp-3); }
+  .feature-grid { grid-template-columns: 1fr 1fr; gap: var(--sp-3); }
+  .radical-grid { grid-template-columns: repeat(auto-fill, minmax(110px, 1fr)); gap: var(--sp-3); }
+  .radical-card .hanzi { font-size: var(--fs-2xl); }
+  .hero h1 { font-size: var(--fs-xl); }
+  .hero-actions .btn { flex: 1; }
+  .btn-lg { padding: 13px 20px; font-size: var(--fs-base); }
+  .stat-card .stat-value { font-size: var(--fs-xl); }
+  .flashcard-scene { max-width: 320px; }
+  .flash-face .hanzi { font-size: 4.5rem; }
+  .level-ring-wrap { flex-direction: column; text-align: center; }
+  .streak-card { flex-direction: column; text-align: center; }
+  #toast-container { left: var(--sp-3); right: var(--sp-3); max-width: none; }
+}
+
+/* Ẩn thanh tìm kiếm trên header khi hẹp, nhưng vẫn có ở trang danh sách */
+@media (max-width: 899px) {
+  .header-search { display: none; }
+}

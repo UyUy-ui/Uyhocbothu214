@@ -1,0 +1,283 @@
+/* ==========================================================================
+   COMPONENTS.CSS — Các khối UI tái sử dụng trên toàn site
+   ========================================================================== */
+
+/* ---------- Buttons ---------- */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--sp-2);
+  padding: 12px 24px;
+  border-radius: var(--radius-full);
+  font-weight: 600;
+  font-size: var(--fs-sm);
+  white-space: nowrap;
+  transition: transform var(--dur-fast) var(--ease-standard),
+              box-shadow var(--dur-fast) var(--ease-standard),
+              background var(--dur-fast) var(--ease-standard),
+              opacity var(--dur-fast) var(--ease-standard);
+}
+.btn:active { transform: scale(0.96); }
+.btn:disabled { opacity: 0.5; cursor: not-allowed; }
+
+.btn-primary {
+  background: var(--color-primary);
+  color: var(--color-primary-contrast);
+  box-shadow: var(--shadow-sm);
+}
+.btn-primary:hover:not(:disabled) { background: var(--color-primary-dark); box-shadow: var(--shadow-md); }
+
+.btn-accent {
+  background: var(--color-accent);
+  color: #fff;
+}
+.btn-accent:hover:not(:disabled) { background: var(--color-accent-dark); }
+
+.btn-outline {
+  background: transparent;
+  color: var(--color-text);
+  border: 1.5px solid var(--color-border-strong);
+}
+.btn-outline:hover:not(:disabled) { border-color: var(--color-primary); color: var(--color-primary); }
+
+.btn-ghost {
+  background: transparent;
+  color: var(--color-text-soft);
+  padding: 10px 16px;
+}
+.btn-ghost:hover:not(:disabled) { background: var(--color-bg-soft); color: var(--color-text); }
+
+.btn-icon {
+  width: 42px; height: 42px;
+  padding: 0;
+  border-radius: var(--radius-full);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--color-bg-soft);
+  color: var(--color-text-soft);
+}
+.btn-icon:hover { background: var(--color-primary-light); color: var(--color-primary); }
+.btn-icon svg { width: 20px; height: 20px; }
+
+.btn-lg { padding: 15px 32px; font-size: var(--fs-md); }
+.btn-block { width: 100%; }
+
+/* ---------- Card ---------- */
+.card {
+  background: var(--color-bg-elevated);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-sm);
+  transition: box-shadow var(--dur-base) var(--ease-standard), transform var(--dur-base) var(--ease-standard);
+}
+.card-hover:hover {
+  box-shadow: var(--shadow-lg);
+  transform: translateY(-4px);
+}
+
+/* ---------- Con dấu triện (signature element) ---------- */
+.seal {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  width: 30px;
+  height: 30px;
+  border-radius: 6px;
+  border: 1.5px solid var(--color-accent);
+  color: var(--color-accent);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-mono);
+  font-size: 10px;
+  font-weight: 700;
+  transform: rotate(-6deg);
+  opacity: 0.75;
+  transition: transform var(--dur-base) var(--ease-out-back), opacity var(--dur-base);
+}
+.card-hover:hover .seal { transform: rotate(0deg) scale(1.08); opacity: 1; }
+
+.seal-stamped {
+  border-style: solid;
+  background: var(--color-accent);
+  color: #fff;
+  opacity: 1;
+  animation: stampIn var(--dur-slow) var(--ease-out-back);
+}
+
+/* ---------- Badge / Chip ---------- */
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 4px 10px;
+  border-radius: var(--radius-full);
+  font-size: var(--fs-xs);
+  font-weight: 600;
+  background: var(--color-bg-soft);
+  color: var(--color-text-soft);
+}
+.badge-primary { background: var(--color-primary-light); color: var(--color-primary-dark); }
+.badge-gold { background: var(--color-gold-light); color: var(--color-gold); }
+.badge-accent { background: var(--color-accent-light); color: var(--color-accent); }
+
+.chip {
+  padding: 8px 16px;
+  border-radius: var(--radius-full);
+  border: 1.5px solid var(--color-border);
+  background: var(--color-bg-elevated);
+  font-size: var(--fs-sm);
+  font-weight: 600;
+  color: var(--color-text-soft);
+  transition: all var(--dur-fast) var(--ease-standard);
+}
+.chip:hover { border-color: var(--color-primary); color: var(--color-primary); }
+.chip.active { background: var(--color-primary); border-color: var(--color-primary); color: #fff; }
+
+/* ---------- Input tìm kiếm ---------- */
+.search-box {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+.search-box svg {
+  position: absolute;
+  left: 16px;
+  width: 18px; height: 18px;
+  color: var(--color-text-faint);
+  pointer-events: none;
+}
+.search-box input {
+  width: 100%;
+  padding: 13px 16px 13px 44px;
+  border-radius: var(--radius-full);
+  border: 1.5px solid var(--color-border);
+  background: var(--color-bg-elevated);
+  color: var(--color-text);
+  transition: border-color var(--dur-fast) var(--ease-standard), box-shadow var(--dur-fast) var(--ease-standard);
+}
+.search-box input:focus {
+  border-color: var(--color-primary);
+  box-shadow: 0 0 0 4px var(--color-primary-light);
+  outline: none;
+}
+.search-box input::placeholder { color: var(--color-text-faint); }
+
+/* ---------- Thanh tiến trình ---------- */
+.progress-bar {
+  height: 10px;
+  border-radius: var(--radius-full);
+  background: var(--color-bg-soft);
+  overflow: hidden;
+  position: relative;
+}
+.progress-bar-fill {
+  height: 100%;
+  border-radius: var(--radius-full);
+  background: linear-gradient(90deg, var(--color-primary), var(--color-primary-dark));
+  transition: width var(--dur-slow) var(--ease-out-back);
+}
+.progress-bar-fill.gold { background: linear-gradient(90deg, var(--color-gold), #A97B1F); }
+
+/* ---------- Toast ---------- */
+#toast-container {
+  position: fixed;
+  top: calc(var(--header-height) + 12px);
+  right: var(--sp-5);
+  z-index: var(--z-toast);
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-2);
+  max-width: 340px;
+}
+.toast {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--sp-3);
+  padding: 14px 16px;
+  border-radius: var(--radius-md);
+  background: var(--color-bg-elevated);
+  border: 1px solid var(--color-border);
+  box-shadow: var(--shadow-lg);
+  animation: toastIn var(--dur-base) var(--ease-out-back);
+}
+.toast.leaving { animation: toastOut var(--dur-fast) var(--ease-standard) forwards; }
+.toast-icon { flex-shrink: 0; width: 22px; height: 22px; }
+.toast-success .toast-icon { color: var(--color-primary); }
+.toast-error .toast-icon { color: var(--color-danger); }
+.toast-info .toast-icon { color: var(--color-info); }
+.toast-title { font-weight: 700; font-size: var(--fs-sm); margin-bottom: 2px; }
+.toast-msg { font-size: var(--fs-xs); color: var(--color-text-soft); }
+
+/* ---------- Modal ---------- */
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: var(--z-modal);
+  background: rgba(14, 23, 18, 0.55);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--sp-5);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity var(--dur-base) var(--ease-standard);
+}
+.modal-overlay.open { opacity: 1; pointer-events: auto; }
+.modal-box {
+  background: var(--color-bg-elevated);
+  border-radius: var(--radius-xl);
+  padding: var(--sp-6);
+  max-width: 480px;
+  width: 100%;
+  max-height: 85vh;
+  overflow-y: auto;
+  box-shadow: var(--shadow-lg);
+  transform: translateY(16px) scale(0.97);
+  transition: transform var(--dur-base) var(--ease-out-back);
+}
+.modal-overlay.open .modal-box { transform: translateY(0) scale(1); }
+
+/* ---------- Empty state ---------- */
+.empty-state {
+  text-align: center;
+  padding: var(--sp-7) var(--sp-4);
+  color: var(--color-text-faint);
+}
+.empty-state svg { width: 56px; height: 56px; margin: 0 auto var(--sp-3); opacity: 0.5; }
+
+/* ---------- Skeleton loading ---------- */
+.skeleton {
+  background: linear-gradient(90deg, var(--color-bg-soft) 25%, var(--color-border) 50%, var(--color-bg-soft) 75%);
+  background-size: 200% 100%;
+  animation: skeletonShine 1.4s ease-in-out infinite;
+  border-radius: var(--radius-md);
+}
+
+/* ---------- Switch (toggle) ---------- */
+.switch {
+  position: relative;
+  width: 48px;
+  height: 28px;
+  border-radius: var(--radius-full);
+  background: var(--color-border-strong);
+  transition: background var(--dur-fast) var(--ease-standard);
+  flex-shrink: 0;
+}
+.switch::after {
+  content: "";
+  position: absolute;
+  top: 3px; left: 3px;
+  width: 22px; height: 22px;
+  border-radius: 50%;
+  background: #fff;
+  box-shadow: var(--shadow-sm);
+  transition: transform var(--dur-base) var(--ease-out-back);
+}
+.switch.on { background: var(--color-primary); }
+.switch.on::after { transform: translateX(20px); }
+
+/* ---------- Icon-text row dùng chung ---------- */
+.icon-row { display: flex; align-items: center; gap: var(--sp-2); }

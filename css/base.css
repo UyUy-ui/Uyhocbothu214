@@ -1,0 +1,126 @@
+/* ==========================================================================
+   BASE.CSS — Reset & kiểu chữ nền tảng
+   ========================================================================== */
+
+*, *::before, *::after { box-sizing: border-box; }
+
+html {
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: var(--color-bg);
+  color: var(--color-text);
+  font-family: var(--font-body);
+  font-size: var(--fs-base);
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+  transition: background var(--dur-base) var(--ease-standard), color var(--dur-base) var(--ease-standard);
+}
+
+/* Vân giấy rất nhẹ trên nền — chi tiết tạo chất liệu, không gây rối mắt */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
+  opacity: 0.5;
+  background-image:
+    radial-gradient(circle at 20% 20%, rgba(31, 122, 77, 0.03), transparent 40%),
+    radial-gradient(circle at 80% 70%, rgba(192, 57, 43, 0.025), transparent 45%);
+}
+
+h1, h2, h3, h4, h5 {
+  margin: 0 0 var(--sp-3);
+  font-family: var(--font-display);
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  color: var(--color-text);
+}
+
+p { margin: 0 0 var(--sp-3); color: var(--color-text-soft); }
+
+a { color: inherit; text-decoration: none; }
+
+ul, ol { margin: 0; padding: 0; list-style: none; }
+
+button, input, select, textarea {
+  font-family: inherit;
+  font-size: inherit;
+  color: inherit;
+}
+
+button { cursor: pointer; background: none; border: none; }
+
+img, svg { display: block; max-width: 100%; }
+
+/* Hán tự — luôn dùng font display để có nét bút lông */
+.hanzi {
+  font-family: var(--font-display);
+  font-weight: 500;
+}
+
+.mono { font-family: var(--font-mono); }
+
+/* Focus rõ ràng cho điều hướng bàn phím — yêu cầu accessibility bắt buộc */
+:focus-visible {
+  outline: 3px solid var(--color-primary);
+  outline-offset: 2px;
+  border-radius: var(--radius-sm);
+}
+
+/* Thanh cuộn tinh gọn (trình duyệt hỗ trợ webkit) */
+::-webkit-scrollbar { width: 10px; height: 10px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb {
+  background: var(--color-border-strong);
+  border-radius: var(--radius-full);
+}
+::-webkit-scrollbar-thumb:hover { background: var(--color-text-faint); }
+
+/* Tôn trọng cài đặt "giảm chuyển động" của người dùng */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+.container {
+  max-width: var(--container-max);
+  margin: 0 auto;
+  padding: 0 var(--sp-5);
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px; height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+/* View chuyển cảnh: mỗi <section class="view"> được app.js bật/tắt */
+.view {
+  display: none;
+  animation: viewFadeIn var(--dur-slow) var(--ease-standard);
+}
+.view.active { display: block; }
+
+#app-loading {
+  position: fixed;
+  inset: 0;
+  z-index: 500;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--color-bg);
+  transition: opacity var(--dur-slow) var(--ease-standard), visibility var(--dur-slow);
+}
+#app-loading.hidden { opacity: 0; visibility: hidden; pointer-events: none; }
